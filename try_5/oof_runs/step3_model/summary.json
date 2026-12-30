@@ -1,0 +1,29 @@
+{
+  "num_samples": 75876,
+  "num_groups": 64,
+  "fit": "full_refit",
+  "refit_epochs": 4,
+  "cv_best_epochs": [
+    11,
+    1,
+    4,
+    16,
+    1
+  ],
+  "threshold": 0.53,
+  "threshold_pooled": 0.53,
+  "pooled_oof_f1": 0.49544586128759943,
+  "threshold_median": 0.54,
+  "threshold_mode": "pooled",
+  "cv_f1_mean": 0.5028354146528,
+  "cv_f1_std": 0.028701025910761294,
+  "cv_best_fold": {
+    "epoch": 11,
+    "threshold": 0.6,
+    "auc": 0.8062648899305445,
+    "f1": 0.5479857090057904,
+    "precision": 0.4481160588353818,
+    "recall": 0.7051363348129359,
+    "accuracy": 0.7577098329261045
+  }
+}

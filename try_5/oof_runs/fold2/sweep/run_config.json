@@ -1,0 +1,419 @@
+{
+  "args": {
+    "full_data_root": "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터",
+    "segments_data_root": "C:\\Users\\user\\PycharmProjects\\0211_pyppg_숨참기 알고리즘\\watch7_pyppgdb_algorithm",
+    "model_path": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\fold2\\step1_model\\best_c_stream_change_model.pt",
+    "outdir": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\fold2\\sweep",
+    "eval_modes": [
+      "beat",
+      "chunk"
+    ],
+    "beat_module": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\beat_accuracy_real_test.py",
+    "chunk_module": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\chunk_accuracy_real_test.py",
+    "sos_module": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\sos_segment_accuracy_real_test.py",
+    "part_policy": "part1_only",
+    "subjects": [
+      "0408_kjm_l",
+      "0408_mjy_l",
+      "0716_ljw_l",
+      "0821_nsy_l",
+      "0821_nsy_s",
+      "0903_ksy_l",
+      "0903_ksy_s",
+      "0905_syj_l",
+      "0910_hjy_l",
+      "0911_mjy_l",
+      "1030_lhh_l",
+      "1030_lhh_s",
+      "1105_knh_s",
+      "1105_lws_l",
+      "1105_lws_s",
+      "1114_syd_l",
+      "1114_syd_s",
+      "1119_gyj_l",
+      "1119_gyj_s",
+      "1126_jsh_l",
+      "1126_jsh_s"
+    ],
+    "only_bases": [
+      "base1",
+      "base2",
+      "base3"
+    ],
+    "eval_scope": "all",
+    "calib_max_seconds": null,
+    "packet_size": 5,
+    "rolling_seconds": 20.0,
+    "safe_margin_seconds": 1.0,
+    "smooth_win": 5,
+    "hi": null,
+    "lo": null,
+    "min_run": 3,
+    "gt_match_len": 30,
+    "gt_search_pad_sec": 2.0,
+    "apnea_grace_sec": 15.0,
+    "post_apnea_sec": 6.0,
+    "chunk_sec": 12.0,
+    "chunk_step_sec": 6.0,
+    "gt_apnea_ratio": 0.5,
+    "pred_vote_ratio": 0.5,
+    "beat_alarm_consecutive": 1,
+    "chunk_alarm_consecutive": 1,
+    "sos_consecutive": 3,
+    "verify_cache": false,
+    "no_plot": true,
+    "no_details": true,
+    "plot_dpi": 130
+  },
+  "modules": {
+    "beat": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\beat_accuracy_real_test.py",
+    "chunk": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\chunk_accuracy_real_test.py"
+  },
+  "core_module": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\beat_accuracy_real_test.py",
+  "model_config": {
+    "context_len": 20,
+    "d_model": 64,
+    "nhead": 4,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "features": [
+      "FO_SP_s",
+      "Downstroke_vel",
+      "HR_bpm",
+      "RR_s",
+      "QI"
+    ],
+    "fs": 25.0,
+    "threshold": 0.5,
+    "method": "C_stream_synthetic_ref90",
+    "note": "Trained on synthetic streams: ref baseN + query(base continuation/apnea)",
+    "fit": "full_refit",
+    "refit_epochs": 2,
+    "threshold_mode": "pooled"
+  },
+  "threshold_from_train": 0.5,
+  "device": "cuda",
+  "excluded_parts": {
+    "0709_hjy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0709_hjy_l\\9_지연_ppg_green_part2.csv"
+    ],
+    "0709_pjy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0709_pjy_l\\9_주연_ppg_green_part2.csv"
+    ],
+    "0709_pjy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0709_pjy_s\\11_주연_ppg_green_part2.csv"
+    ],
+    "0711_csh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0711_csh_l\\9_수환_ppg_green_part2.csv"
+    ],
+    "0711_csh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0711_csh_s\\11_수환_ppg_green_part2.csv"
+    ],
+    "0713_ogy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0713_ogy_l\\9_긍요_ppg_green_part2.csv"
+    ],
+    "0713_phr_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0713_phr_l\\9_해름_ppg_green_part2.csv"
+    ],
+    "0713_phr_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0713_phr_s\\11_해름_ppg_green_part2.csv"
+    ],
+    "0715_cis_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0715_cis_l\\9_인서_ppg_green_part2.csv"
+    ],
+    "0715_cis_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0715_cis_s\\11_인서_ppg_green_part2.csv"
+    ],
+    "0715_ldg_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0715_ldg_l\\9_동근_ppg_green_part2.csv"
+    ],
+    "0715_ldg_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0715_ldg_s\\11_동근_ppg_green_part2.csv"
+    ],
+    "0716_jyb_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0716_jyb_l\\9_유빈_ppg_green_part2.csv"
+    ],
+    "0716_jyb_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0716_jyb_s\\11_유빈_ppg_green_part2.csv"
+    ],
+    "0716_ljw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0716_ljw_l\\9_지우_ppg_green_part2.csv"
+    ],
+    "0721_cgg_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_cgg_l\\9_최광규_ppg_green_part2.csv"
+    ],
+    "0721_cgg_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_cgg_s\\11_최광규_ppg_green_part2.csv"
+    ],
+    "0721_jcy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_jcy_l\\9_주찬영_ppg_green_part2.csv"
+    ],
+    "0721_jcy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_jcy_s\\11_주찬영_ppg_green_part2.csv"
+    ],
+    "0721_ksh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_ksh_l\\9_강선혁_ppg_green_part2.csv"
+    ],
+    "0721_ksh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0721_ksh_s\\11_강선혁_ppg_green_part2.csv"
+    ],
+    "0723_kkw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_kkw_l\\9_김경우_ppg_green_part2.csv"
+    ],
+    "0723_kkw_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_kkw_s\\11_김경우_ppg_green_part2.csv"
+    ],
+    "0723_kys_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_kys_l\\9_B_ppg_green_part2.csv"
+    ],
+    "0723_kys_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_kys_s\\11_B_ppg_green_part2.csv"
+    ],
+    "0723_msj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_msj_l\\9_A_ppg_green_part2.csv"
+    ],
+    "0723_pjb_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_pjb_l\\9_이종범_ppg_green_part2.csv"
+    ],
+    "0723_pjb_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0723_pjb_s\\11_이종범_ppg_green_part2.csv"
+    ],
+    "0821_khj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0821_khj_l\\9_혜정_ppg_green_part2.csv"
+    ],
+    "0821_khj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0821_khj_s\\11_혜정_ppg_green_part2.csv"
+    ],
+    "0821_nsy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0821_nsy_l\\9_수연_ppg_green_part2.csv"
+    ],
+    "0821_nsy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0821_nsy_s\\11_수연_ppg_green_part2.csv"
+    ],
+    "0918_lyg_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\0918_lyg_l\\9_유근요_ppg_green_part2.csv"
+    ],
+    "1029_lhj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1029_lhj_l\\11_이현정_ppg_green_part2.csv"
+    ],
+    "1029_lhj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1029_lhj_s\\9_이현정_ppg_green_part2.csv"
+    ],
+    "1030_jdh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1030_jdh_l\\9_정다현_ppg_green_part2.csv"
+    ],
+    "1030_jdh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1030_jdh_s\\11_정다현_ppg_green_part2.csv"
+    ],
+    "1030_lhh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1030_lhh_l\\9_이현호_ppg_green_part2.csv"
+    ],
+    "1030_lhh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1030_lhh_s\\11_이현호_ppg_green_part2.csv"
+    ],
+    "1102_jty_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1102_jty_l\\9_정태영_ppg_green_part2.csv"
+    ],
+    "1102_jty_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1102_jty_s\\11_정태영_ppg_green_part2.csv"
+    ],
+    "1104_jjh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_jjh_l\\9_정지호_ppg_green_part2.csv"
+    ],
+    "1104_jjh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_jjh_s\\11_정지호_ppg_green_part2.csv"
+    ],
+    "1104_kha_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_kha_l\\9_정윤_ppg_green_part2.csv"
+    ],
+    "1104_kha_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_kha_s\\11_정윤_ppg_green_part2.csv"
+    ],
+    "1104_khl_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_khl_l\\9_김하린_ppg_green_part2.csv"
+    ],
+    "1104_khl_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_khl_s\\11_김하린_ppg_green_part2.csv"
+    ],
+    "1104_khw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_khw_l\\9_김혜원_ppg_green_part2.csv"
+    ],
+    "1104_khw_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_khw_s\\11_김혜원_ppg_green_part2.csv"
+    ],
+    "1104_sjw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_sjw_l\\9_신지원_ppg_green_part2.csv"
+    ],
+    "1104_sjw_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1104_sjw_s\\11_신지원_ppg_green_part2.csv"
+    ],
+    "1105_knh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_knh_s\\11_김나현_ppg_green_part2.csv"
+    ],
+    "1105_lhr_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_lhr_l\\9_이효령_ppg_green_part2.csv"
+    ],
+    "1105_lhr_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_lhr_s\\11_이효령_ppg_green_part2.csv"
+    ],
+    "1105_lws_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_lws_l\\9_이우성_ppg_green_part2.csv"
+    ],
+    "1105_lws_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_lws_s\\11_이우성_ppg_green_part2.csv"
+    ],
+    "1105_nmk_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_nmk_l\\9_나민경_ppg_green_part2.csv"
+    ],
+    "1105_nmk_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_nmk_s\\11_나민경_ppg_green_part2.csv"
+    ],
+    "1105_pdm_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_pdm_l\\9_박다민_ppg_green_part2.csv"
+    ],
+    "1105_pdm_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1105_pdm_s\\11_박다민_ppg_green_part2.csv"
+    ],
+    "1108_hmw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1108_hmw_l\\9_한민욱_ppg_green_part2.csv"
+    ],
+    "1108_hmw_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1108_hmw_s\\11_한민욱_ppg_green_part2.csv"
+    ],
+    "1111_lsj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_lsj_l\\9_이수진_ppg_green_part2.csv"
+    ],
+    "1111_lsj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_lsj_s\\11_이수진_ppg_green_part2.csv"
+    ],
+    "1111_lsy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_lsy_l\\9_이승연_ppg_green_part2.csv"
+    ],
+    "1111_lsy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_lsy_s\\11_이승연_ppg_green_part2.csv"
+    ],
+    "1111_pje_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_pje_l\\9_박정은_ppg_green_part2.csv"
+    ],
+    "1111_pje_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1111_pje_s\\11_박정은_ppg_green_part2.csv"
+    ],
+    "1113_hjw_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_hjw_l\\9_한지원_ppg_green_part2.csv"
+    ],
+    "1113_hjw_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_hjw_s\\11_한지원_ppg_green_part2.csv"
+    ],
+    "1113_hyb_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_hyb_l\\9_황유빈_ppg_green_part2.csv"
+    ],
+    "1113_hyb_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_hyb_s\\11_황유빈_ppg_green_part2.csv"
+    ],
+    "1113_lsh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_lsh_l\\9_이수현_ppg_green_part2.csv"
+    ],
+    "1113_lsh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_lsh_s\\11_이수현_ppg_green_part2.csv"
+    ],
+    "1113_yje_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_yje_l\\9_양지은_ppg_green_part2.csv"
+    ],
+    "1113_yje_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1113_yje_s\\11_양지은_ppg_green_part2.csv"
+    ],
+    "1114_syd_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1114_syd_l\\9_송영달_ppg_green_part2.csv"
+    ],
+    "1114_syd_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1114_syd_s\\11_송영달_ppg_green_part2.csv"
+    ],
+    "1115_yjh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1115_yjh_l\\9_윤지하_ppg_green_part2.csv"
+    ],
+    "1115_yjh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1115_yjh_s\\11_윤지하_ppg_green_part2.csv"
+    ],
+    "1116_gye_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1116_gye_l\\9_고영은_ppg_green_part2.csv"
+    ],
+    "1116_gye_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1116_gye_s\\11_고영은_ppg_green_part2.csv"
+    ],
+    "1116_pyn_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1116_pyn_l\\9_지민_ppg_green_part2.csv"
+    ],
+    "1118_lje_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1118_lje_l\\9_이주은_ppg_green_part2.csv"
+    ],
+    "1118_lje_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1118_lje_s\\11_이주은_ppg_green_part2.csv"
+    ],
+    "1119_cdi_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_cdi_l\\9_최다인_ppg_green_part2.csv"
+    ],
+    "1119_cdi_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_cdi_s\\11_최다인_ppg_green_part2.csv"
+    ],
+    "1119_cjy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_cjy_l\\9_최지윤_ppg_green_part2.csv"
+    ],
+    "1119_cjy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_cjy_s\\11_최지윤_ppg_green_part2.csv"
+    ],
+    "1119_ghj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_ghj_l\\9_권현정_ppg_green_part2.csv"
+    ],
+    "1119_ghj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_ghj_s\\11_권현정_ppg_green_part2.csv"
+    ],
+    "1119_gyj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_gyj_l\\9_고예진_ppg_green_part2.csv"
+    ],
+    "1119_gyj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_gyj_s\\11_고예진_ppg_green_part2.csv"
+    ],
+    "1119_pjy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_pjy_l\\9_박주영_ppg_green_part2.csv"
+    ],
+    "1119_pjy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_pjy_s\\11_박주영_ppg_green_part2.csv"
+    ],
+    "1119_sys_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_sys_l\\9_심예솔_ppg_green_part2.csv"
+    ],
+    "1119_sys_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1119_sys_s\\11_심예솔_ppg_green_part2.csv"
+    ],
+    "1125_kjh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_kjh_l\\9_김재호_ppg_green_part2.csv"
+    ],
+    "1125_kjh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_kjh_s\\11_김재호_ppg_green_part2.csv"
+    ],
+    "1125_kty_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_kty_l\\9_강태욱_ppg_green_part2.csv"
+    ],
+    "1125_kty_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_kty_s\\11_강태욱_ppg_green_part2.csv"
+    ],
+    "1125_msj_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_msj_l\\9_민서진_ppg_green_part2.csv"
+    ],
+    "1125_msj_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1125_msj_s\\11_민서진_ppg_green_part2.csv"
+    ],
+    "1126_chy_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1126_chy_l\\9_추효영_ppg_green_part2.csv"
+    ],
+    "1126_chy_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1126_chy_s\\11_추효영_ppg_green_part2.csv"
+    ],
+    "1126_jsh_l": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1126_jsh_l\\9_지수현_ppg_green_part2.csv"
+    ],
+    "1126_jsh_s": [
+      "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터\\1126_jsh_s\\11_지수현_ppg_green_part2.csv"
+    ]
+  }
+}

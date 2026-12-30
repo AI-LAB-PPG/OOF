@@ -1,0 +1,57 @@
+{
+  "input": "try_5/oof_runs/sweep/calib_sweep_all.csv",
+  "tag": "sweep",
+  "metric": "chunk_bal_acc",
+  "lower_is_better": false,
+  "label_rule": "consensus",
+  "abs_good_cut": 0.7439869123291636,
+  "abs_bad_cut": 0.6417417331241446,
+  "threshold_info": {
+    "requested_method": "gmm",
+    "method": "gmm",
+    "gmm": {
+      "means": [
+        0.531704364335837,
+        0.8230011711877432
+      ],
+      "sds": [
+        0.10309428010975838,
+        0.10420506094169842
+      ],
+      "weights": [
+        0.6067598485696596,
+        0.3932401514303405
+      ],
+      "bic_1comp": -161.43447862479445,
+      "bic_2comp": -171.68986484699678,
+      "bimodal_by_bic": true,
+      "posterior_threshold": 0.692937146928367
+    }
+  },
+  "rel_good": 0.05,
+  "rel_bad": 0.15,
+  "bad_if_false_sos": false,
+  "counts_final": {
+    "good": 58,
+    "ambiguous": 183,
+    "bad": 30,
+    "excluded": 19
+  },
+  "counts_abs": {
+    "bad": 145,
+    "good": 83,
+    "ambiguous": 43,
+    "excluded": 19
+  },
+  "counts_rel": {
+    "good": 159,
+    "ambiguous": 76,
+    "bad": 36,
+    "excluded": 19
+  },
+  "n_subjects": 105,
+  "n_persons": 65,
+  "excluded_reasons": {
+    "metric_nan": 19
+  }
+}

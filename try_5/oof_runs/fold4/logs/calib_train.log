@@ -1,0 +1,35 @@
+C:\Users\user\PycharmProjects\hello\.venv\Scripts\python.exe C:\Users\user\PycharmProjects\step2_calib_model\4_train_calib_classifier.py --labels_csv C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\labels_train.csv --label_col final_label --segments_data_root "C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm" --test_module C:\Users\user\PycharmProjects\step2_calib_model\beat_accuracy_real_test.py --outdir C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model
+
+[DATA] feature: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm 에서 직접 계산 (C:\Users\user\PycharmProjects\step2_calib_model\beat_accuracy_real_test.py)
+[DATA] good 67 / bad 112 (사람 46명), feature ['FO_SP_s__mean', 'FO_SP_s__cv', 'SP_DN_s__cv', 'Amp_SP__mean']
+[CV] Leave-One-Person-Out (46회) ...
+  ... LOPO 5/46 명
+  ... LOPO 10/46 명
+  ... LOPO 15/46 명
+  ... LOPO 20/46 명
+  ... LOPO 25/46 명
+  ... LOPO 30/46 명
+  ... LOPO 35/46 명
+  ... LOPO 40/46 명
+  ... LOPO 45/46 명
+  ... LOPO 46/46 명
+
+====================================================================================================
+[CV 결과] 사람 한 명씩 빼고 학습 -> 그 사람으로 테스트한 예측 기준
+   model      AUC [95% CI]  bal_acc  bad_recall  good_recall  good_precision  n_pred_good
+majority              0.50    0.500       1.000        0.000             NaN            0
+  single 0.69 [0.58, 0.78]    0.714       0.562        0.866           0.542          107
+  score2 0.73 [0.62, 0.82]    0.689       0.571        0.806           0.529          102
+  logreg 0.73 [0.63, 0.82]    0.680       0.554        0.806           0.519          104
+   bad_recall = bad를 bad로 잡은 비율 / good_recall = good을 good으로 살린 비율 / good_precision = good이라 판정한 것 중 진짜 good 비율
+   (모델 비교가 공정하도록 모두 threshold 0.5 기준. class_weight=balanced라 0.5가 기본 기준점)
+----------------------------------------------------------------------------------------------------
+[최종 모델] logreg, C=0.01, threshold 0.53 (balanced accuracy 최대)
+  이 threshold에서: balAcc 0.73, bad 검출률 0.70, good 재현율 0.76, good 정밀도 0.60 (threshold를 검증 예측으로 골랐으므로 약간 낙관적)
+  AUC 0.73, 95% CI 하한 0.63 > 0.5 -> 우연보다는 확실히 나은 분류기
+  4개 feature 모델이 단순 모델(최고 AUC 0.73)보다 거의 낫지 않음 -> 더 단순한 모델을 써도 됨
+  feature 기여 (표준화 계수, + good 쪽 / - bad 쪽):  FO_SP_s__mean +0.15, FO_SP_s__cv -0.14, SP_DN_s__cv -0.15, Amp_SP__mean +0.16
+  주의: 4개 feature를 같은 데이터로 골랐으므로 위 성능은 실제보다 약간 낙관적일 수 있음.
+====================================================================================================
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\calib_classifier.joblib  (predict_calib.py --model 로 사용)
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\metrics.csv, C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\threshold_table.csv, C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\cv_predictions.csv, C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold4\calib_model\plots

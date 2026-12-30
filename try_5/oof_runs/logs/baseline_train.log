@@ -1,0 +1,117 @@
+C:\Users\user\PycharmProjects\hello\.venv\Scripts\python.exe C:\Users\user\PycharmProjects\model_improvement\train_full.py --data_root C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\baseline_train_root --outdir C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\baseline_model --seed 42
+
+C:\Users\user\PycharmProjects\model_improvement\train_code.py:319: RuntimeWarning: Mean of empty slice
+  mu = np.nanmean(base_seq, axis=0)
+C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\numpy\lib\nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\user\PycharmProjects\model_improvement\train_code.py:319: RuntimeWarning: Mean of empty slice
+  mu = np.nanmean(base_seq, axis=0)
+C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\numpy\lib\nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\user\PycharmProjects\model_improvement\train_code.py:319: RuntimeWarning: Mean of empty slice
+  mu = np.nanmean(base_seq, axis=0)
+C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\numpy\lib\nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\user\PycharmProjects\model_improvement\train_code.py:319: RuntimeWarning: Mean of empty slice
+  mu = np.nanmean(base_seq, axis=0)
+C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\numpy\lib\nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\user\PycharmProjects\model_improvement\train_code.py:319: RuntimeWarning: Mean of empty slice
+  mu = np.nanmean(base_seq, axis=0)
+C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\numpy\lib\nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+[fold 1] epoch=001 loss=0.9785 auc=0.7656 f1=0.4989 thr=0.540
+[fold 1] epoch=002 loss=0.9332 auc=0.7500 f1=0.4950 thr=0.610
+[fold 1] epoch=003 loss=0.9139 auc=0.7677 f1=0.5086 thr=0.560
+[fold 1] epoch=004 loss=0.8945 auc=0.7865 f1=0.5331 thr=0.570
+[fold 1] epoch=005 loss=0.8746 auc=0.7784 f1=0.5222 thr=0.620
+[fold 1] epoch=006 loss=0.8600 auc=0.7681 f1=0.5077 thr=0.610
+[fold 1] epoch=007 loss=0.8448 auc=0.7843 f1=0.5141 thr=0.580
+[fold 1] epoch=008 loss=0.8296 auc=0.7865 f1=0.5196 thr=0.670
+[fold 1] epoch=009 loss=0.8121 auc=0.7862 f1=0.5247 thr=0.650
+[fold 2] epoch=001 loss=0.9614 auc=0.6865 f1=0.4462 thr=0.490
+[fold 2] epoch=002 loss=0.9134 auc=0.6708 f1=0.4325 thr=0.420
+[fold 2] epoch=003 loss=0.8942 auc=0.6931 f1=0.4495 thr=0.570
+[fold 2] epoch=004 loss=0.8699 auc=0.6963 f1=0.4544 thr=0.440
+[fold 2] epoch=005 loss=0.8518 auc=0.6831 f1=0.4477 thr=0.400
+[fold 2] epoch=006 loss=0.8395 auc=0.6960 f1=0.4597 thr=0.420
+[fold 2] epoch=007 loss=0.8210 auc=0.6857 f1=0.4486 thr=0.480
+[fold 2] epoch=008 loss=0.8057 auc=0.6916 f1=0.4568 thr=0.610
+[fold 2] epoch=009 loss=0.7908 auc=0.6971 f1=0.4537 thr=0.480
+[fold 2] epoch=010 loss=0.7778 auc=0.7010 f1=0.4631 thr=0.560
+[fold 2] epoch=011 loss=0.7607 auc=0.6812 f1=0.4467 thr=0.520
+[fold 2] epoch=012 loss=0.7520 auc=0.6773 f1=0.4458 thr=0.370
+[fold 2] epoch=013 loss=0.7399 auc=0.6950 f1=0.4582 thr=0.510
+[fold 2] epoch=014 loss=0.7321 auc=0.6923 f1=0.4527 thr=0.340
+[fold 2] epoch=015 loss=0.7219 auc=0.6956 f1=0.4565 thr=0.420
+[fold 3] epoch=001 loss=0.9631 auc=0.7351 f1=0.4741 thr=0.490
+[fold 3] epoch=002 loss=0.9183 auc=0.7335 f1=0.4793 thr=0.560
+[fold 3] epoch=003 loss=0.8943 auc=0.7418 f1=0.4870 thr=0.480
+[fold 3] epoch=004 loss=0.8747 auc=0.7475 f1=0.4920 thr=0.520
+[fold 3] epoch=005 loss=0.8529 auc=0.7295 f1=0.4789 thr=0.370
+[fold 3] epoch=006 loss=0.8434 auc=0.7347 f1=0.4711 thr=0.380
+[fold 3] epoch=007 loss=0.8259 auc=0.7506 f1=0.4938 thr=0.470
+[fold 3] epoch=008 loss=0.8098 auc=0.7473 f1=0.4850 thr=0.440
+[fold 3] epoch=009 loss=0.7942 auc=0.7463 f1=0.4937 thr=0.400
+[fold 3] epoch=010 loss=0.7830 auc=0.7372 f1=0.4855 thr=0.520
+[fold 3] epoch=011 loss=0.7652 auc=0.7544 f1=0.5014 thr=0.490
+[fold 3] epoch=012 loss=0.7550 auc=0.7485 f1=0.5013 thr=0.490
+[fold 3] epoch=013 loss=0.7402 auc=0.7529 f1=0.5069 thr=0.450
+[fold 3] epoch=014 loss=0.7319 auc=0.7504 f1=0.5023 thr=0.440
+[fold 3] epoch=015 loss=0.7157 auc=0.7556 f1=0.5060 thr=0.430
+[fold 3] epoch=016 loss=0.7142 auc=0.7533 f1=0.5032 thr=0.530
+[fold 3] epoch=017 loss=0.7081 auc=0.7464 f1=0.4995 thr=0.550
+[fold 3] epoch=018 loss=0.7029 auc=0.7514 f1=0.5061 thr=0.400
+[fold 4] epoch=001 loss=0.9802 auc=0.7633 f1=0.4994 thr=0.550
+[fold 4] epoch=002 loss=0.9335 auc=0.7595 f1=0.5068 thr=0.490
+[fold 4] epoch=003 loss=0.9032 auc=0.7608 f1=0.5104 thr=0.540
+[fold 4] epoch=004 loss=0.8846 auc=0.7455 f1=0.5028 thr=0.510
+[fold 4] epoch=005 loss=0.8642 auc=0.7546 f1=0.5144 thr=0.590
+[fold 4] epoch=006 loss=0.8469 auc=0.7543 f1=0.5124 thr=0.580
+[fold 4] epoch=007 loss=0.8307 auc=0.7471 f1=0.5087 thr=0.510
+[fold 4] epoch=008 loss=0.8080 auc=0.7456 f1=0.5069 thr=0.600
+[fold 4] epoch=009 loss=0.7975 auc=0.7431 f1=0.5133 thr=0.600
+[fold 4] epoch=010 loss=0.7805 auc=0.7299 f1=0.4924 thr=0.550
+[fold 5] epoch=001 loss=0.9458 auc=0.6738 f1=0.4173 thr=0.500
+[fold 5] epoch=002 loss=0.8958 auc=0.6960 f1=0.4374 thr=0.500
+[fold 5] epoch=003 loss=0.8763 auc=0.6700 f1=0.4096 thr=0.370
+[fold 5] epoch=004 loss=0.8570 auc=0.6895 f1=0.4328 thr=0.600
+[fold 5] epoch=005 loss=0.8353 auc=0.6691 f1=0.4115 thr=0.540
+[fold 5] epoch=006 loss=0.8157 auc=0.6987 f1=0.4264 thr=0.590
+[fold 5] epoch=007 loss=0.8042 auc=0.6883 f1=0.4176 thr=0.450
+[CV] best epochs=[4, 10, 13, 5, 2] -> refit 5 epoch | threshold pooled=0.550 (OOF F1 0.4860), median=0.560 -> 사용 0.550
+[refit] epoch=001/5 loss=0.9655
+[refit] epoch=002/5 loss=0.9230
+[refit] epoch=003/5 loss=0.9063
+[refit] epoch=004/5 loss=0.8874
+[refit] epoch=005/5 loss=0.8721
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\baseline_model\best_c_stream_change_model.pt
+{
+  "num_samples": 92323,
+  "num_groups": 68,
+  "fit": "full_refit",
+  "refit_epochs": 5,
+  "cv_best_epochs": [
+    4,
+    10,
+    13,
+    5,
+    2
+  ],
+  "threshold": 0.55,
+  "threshold_pooled": 0.55,
+  "pooled_oof_f1": 0.4860293831105569,
+  "threshold_median": 0.56,
+  "threshold_mode": "pooled",
+  "cv_f1_mean": 0.490994156797365,
+  "cv_f1_std": 0.03528207211316807,
+  "cv_best_fold": {
+    "epoch": 4,
+    "threshold": 0.5700000000000001,
+    "auc": 0.7865456972844875,
+    "f1": 0.5331325301204819,
+    "precision": 0.43177752480078063,
+    "recall": 0.6966675413277355,
+    "accuracy": 0.7490149511523723
+  }
+}

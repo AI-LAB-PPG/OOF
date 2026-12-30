@@ -1,0 +1,39 @@
+{
+  "test_root": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\final_test_data",
+  "gt_root": "C:\\Users\\user\\PycharmProjects\\0211_pyppg_숨참기 알고리즘\\watch7_pyppgdb_algorithm",
+  "model": [
+    "step1=C:\\Users\\user\\PycharmProjects\\step1_apnea_model\\output_train\\best_c_stream_change_model.pt",
+    "train_all=C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\baseline_model\\best_c_stream_change_model.pt",
+    "oof_hybrid=C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\step3_model\\best_c_stream_change_model.pt"
+  ],
+  "beat_module": null,
+  "chunk_module": null,
+  "outdir": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\compare",
+  "n_boot": 2000,
+  "seed": 0,
+  "keep_runs": false,
+  "calib_mode": "auto",
+  "calib_max_seconds": null,
+  "ref_seconds": 90.0,
+  "packet_size": 5,
+  "rolling_seconds": 20.0,
+  "safe_margin_seconds": 1.0,
+  "smooth_win": 5,
+  "hi": null,
+  "lo": null,
+  "min_run": 3,
+  "gt_match_len": 30,
+  "gt_search_pad_sec": 2.0,
+  "apnea_grace_sec": 15.0,
+  "onset_tolerance_sec": 0.0,
+  "chunk_sec": 12.0,
+  "chunk_step_sec": 6.0,
+  "post_apnea_sec": 6.0,
+  "gt_apnea_ratio": 0.5,
+  "pred_vote_ratio": 0.5,
+  "models": {
+    "step1": "C:\\Users\\user\\PycharmProjects\\step1_apnea_model\\output_train\\best_c_stream_change_model.pt",
+    "train_all": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\baseline_model\\best_c_stream_change_model.pt",
+    "oof_hybrid": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\step3_model\\best_c_stream_change_model.pt"
+  }
+}

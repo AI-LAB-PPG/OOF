@@ -1,0 +1,46 @@
+{
+  "args": {
+    "data_root": "C:\\Users\\user\\PycharmProjects\\0211_pyppg_숨참기 알고리즘\\watch7_pyppgdb_algorithm",
+    "full_data_root": "C:\\Users\\user\\PycharmProjects\\숨참기_transformer\\워치7 숨참기 데이터",
+    "test_root": "try_5\\final_test_data",
+    "step2_dir": "..\\step2_calib_model",
+    "step1_model": "..\\step1_apnea_model\\output_train\\best_c_stream_change_model.pt",
+    "outdir": "try_5\\oof_runs",
+    "reuse_dir": null,
+    "start_stage": "compare",
+    "stop_stage": "compare",
+    "with_baseline": true,
+    "n_folds": 5,
+    "seed": 42,
+    "max_idx": 3,
+    "trainer": "refit",
+    "train_args": "",
+    "sweep_modes": [
+      "beat",
+      "chunk"
+    ],
+    "sweep_bases": [
+      "base1",
+      "base2",
+      "base3"
+    ],
+    "sweep_plots": false,
+    "label_metric": "chunk_bal_acc",
+    "label_rule": "absolute",
+    "label_args": "",
+    "label_col": "final_label",
+    "calib_args": "",
+    "rule": "hybrid",
+    "calib_seconds": 90.0,
+    "drop_frac": 0.3,
+    "hybrid_min_score_l": 0.45,
+    "hybrid_drop_frac_s": 0.3,
+    "unjudgeable": "keep",
+    "compare_args": "",
+    "keep_copies": false,
+    "quiet": false
+  },
+  "stages": [
+    "compare"
+  ]
+}

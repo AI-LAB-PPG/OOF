@@ -1,0 +1,10 @@
+﻿posture,sessions,kept_sessions,pairs,kept_pairs,persons,kept_persons,coverage_sessions,rule,final
+l,62,54,179,155,62,54,0.8709677419354839,threshold,False
+s,47,5,125,15,47,5,0.10638297872340426,threshold,False
+ALL,109,59,304,170,68,55,0.5412844036697247,threshold,False
+l,62,46,179,131,62,46,0.7419354838709677,posture_q,False
+s,47,33,125,89,47,33,0.7021276595744681,posture_q,False
+ALL,109,79,304,220,68,58,0.7247706422018348,posture_q,False
+l,62,57,179,164,62,57,0.9193548387096774,hybrid,True
+s,47,33,125,89,47,33,0.7021276595744681,hybrid,True
+ALL,109,90,304,253,68,64,0.8256880733944955,hybrid,True

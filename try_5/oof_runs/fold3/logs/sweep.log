@@ -1,0 +1,486 @@
+C:\Users\user\PycharmProjects\hello\.venv\Scripts\python.exe C:\Users\user\PycharmProjects\step2_calib_model\1_cali_sweep_test.py --full_data_root "C:\Users\user\PycharmProjects\숨참기_transformer\워치7 숨참기 데이터" --segments_data_root "C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm" --model_path C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold3\step1_model\best_c_stream_change_model.pt --outdir C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold3\sweep --eval_modes beat chunk --beat_module C:\Users\user\PycharmProjects\step2_calib_model\beat_accuracy_real_test.py --chunk_module C:\Users\user\PycharmProjects\step2_calib_model\chunk_accuracy_real_test.py --sos_module C:\Users\user\PycharmProjects\step2_calib_model\sos_segment_accuracy_real_test.py --subjects 0408_syj_l 0709_hjy_l 0721_cgg_l 0721_cgg_s 0902_hjy_s 0903_ogy_l 0903_ogy_s 0910_ahr_l 0910_kjm_l 0911_pjy_l 0918_lyg_l 0918_lyg_s 1105_nmk_l 1105_nmk_s 1111_lsy_l 1111_lsy_s 1116_gye_l 1116_gye_s 1119_sys_l 1119_sys_s --only_bases base1 base2 base3 --no_plot --no_details
+
+[INIT] [beat] beat_accuracy_real_test.py 에 evaluate_segment_alarm_beat 가 없음 -> beat 모드는 구간 단위 평가 없이 beat 단위 지표만 계산합니다.
+[INIT] [chunk] chunk_accuracy_real_test.py 에 evaluate_segment_alarm 가 없음 -> chunk 모드는 구간 단위 평가 없이 chunk 단위 지표만 계산합니다.
+[INIT] eval modes = ['beat', 'chunk'], 신호처리/추론 core = C:\Users\user\PycharmProjects\step2_calib_model\beat_accuracy_real_test.py
+[INIT] part_policy=part1_only: 107개 subject에서 part1만 사용
+         0709_hjy_l: 제외 ['9_지연_ppg_green_part2.csv']
+         0709_pjy_l: 제외 ['9_주연_ppg_green_part2.csv']
+         0709_pjy_s: 제외 ['11_주연_ppg_green_part2.csv']
+         0711_csh_l: 제외 ['9_수환_ppg_green_part2.csv']
+         0711_csh_s: 제외 ['11_수환_ppg_green_part2.csv']
+         0713_ogy_l: 제외 ['9_긍요_ppg_green_part2.csv']
+         0713_phr_l: 제외 ['9_해름_ppg_green_part2.csv']
+         0713_phr_s: 제외 ['11_해름_ppg_green_part2.csv']
+         0715_cis_l: 제외 ['9_인서_ppg_green_part2.csv']
+         0715_cis_s: 제외 ['11_인서_ppg_green_part2.csv']
+         0715_ldg_l: 제외 ['9_동근_ppg_green_part2.csv']
+         0715_ldg_s: 제외 ['11_동근_ppg_green_part2.csv']
+         0716_jyb_l: 제외 ['9_유빈_ppg_green_part2.csv']
+         0716_jyb_s: 제외 ['11_유빈_ppg_green_part2.csv']
+         0716_ljw_l: 제외 ['9_지우_ppg_green_part2.csv']
+         0721_cgg_l: 제외 ['9_최광규_ppg_green_part2.csv']
+         0721_cgg_s: 제외 ['11_최광규_ppg_green_part2.csv']
+         0721_jcy_l: 제외 ['9_주찬영_ppg_green_part2.csv']
+         0721_jcy_s: 제외 ['11_주찬영_ppg_green_part2.csv']
+         0721_ksh_l: 제외 ['9_강선혁_ppg_green_part2.csv']
+         0721_ksh_s: 제외 ['11_강선혁_ppg_green_part2.csv']
+         0723_kkw_l: 제외 ['9_김경우_ppg_green_part2.csv']
+         0723_kkw_s: 제외 ['11_김경우_ppg_green_part2.csv']
+         0723_kys_l: 제외 ['9_B_ppg_green_part2.csv']
+         0723_kys_s: 제외 ['11_B_ppg_green_part2.csv']
+         0723_msj_l: 제외 ['9_A_ppg_green_part2.csv']
+         0723_pjb_l: 제외 ['9_이종범_ppg_green_part2.csv']
+         0723_pjb_s: 제외 ['11_이종범_ppg_green_part2.csv']
+         0821_khj_l: 제외 ['9_혜정_ppg_green_part2.csv']
+         0821_khj_s: 제외 ['11_혜정_ppg_green_part2.csv']
+         0821_nsy_l: 제외 ['9_수연_ppg_green_part2.csv']
+         0821_nsy_s: 제외 ['11_수연_ppg_green_part2.csv']
+         0918_lyg_l: 제외 ['9_유근요_ppg_green_part2.csv']
+         1029_lhj_l: 제외 ['11_이현정_ppg_green_part2.csv']
+         1029_lhj_s: 제외 ['9_이현정_ppg_green_part2.csv']
+         1030_jdh_l: 제외 ['9_정다현_ppg_green_part2.csv']
+         1030_jdh_s: 제외 ['11_정다현_ppg_green_part2.csv']
+         1030_lhh_l: 제외 ['9_이현호_ppg_green_part2.csv']
+         1030_lhh_s: 제외 ['11_이현호_ppg_green_part2.csv']
+         1102_jty_l: 제외 ['9_정태영_ppg_green_part2.csv']
+         1102_jty_s: 제외 ['11_정태영_ppg_green_part2.csv']
+         1104_jjh_l: 제외 ['9_정지호_ppg_green_part2.csv']
+         1104_jjh_s: 제외 ['11_정지호_ppg_green_part2.csv']
+         1104_kha_l: 제외 ['9_정윤_ppg_green_part2.csv']
+         1104_kha_s: 제외 ['11_정윤_ppg_green_part2.csv']
+         1104_khl_l: 제외 ['9_김하린_ppg_green_part2.csv']
+         1104_khl_s: 제외 ['11_김하린_ppg_green_part2.csv']
+         1104_khw_l: 제외 ['9_김혜원_ppg_green_part2.csv']
+         1104_khw_s: 제외 ['11_김혜원_ppg_green_part2.csv']
+         1104_sjw_l: 제외 ['9_신지원_ppg_green_part2.csv']
+         1104_sjw_s: 제외 ['11_신지원_ppg_green_part2.csv']
+         1105_knh_s: 제외 ['11_김나현_ppg_green_part2.csv']
+         1105_lhr_l: 제외 ['9_이효령_ppg_green_part2.csv']
+         1105_lhr_s: 제외 ['11_이효령_ppg_green_part2.csv']
+         1105_lws_l: 제외 ['9_이우성_ppg_green_part2.csv']
+         1105_lws_s: 제외 ['11_이우성_ppg_green_part2.csv']
+         1105_nmk_l: 제외 ['9_나민경_ppg_green_part2.csv']
+         1105_nmk_s: 제외 ['11_나민경_ppg_green_part2.csv']
+         1105_pdm_l: 제외 ['9_박다민_ppg_green_part2.csv']
+         1105_pdm_s: 제외 ['11_박다민_ppg_green_part2.csv']
+         1108_hmw_l: 제외 ['9_한민욱_ppg_green_part2.csv']
+         1108_hmw_s: 제외 ['11_한민욱_ppg_green_part2.csv']
+         1111_lsj_l: 제외 ['9_이수진_ppg_green_part2.csv']
+         1111_lsj_s: 제외 ['11_이수진_ppg_green_part2.csv']
+         1111_lsy_l: 제외 ['9_이승연_ppg_green_part2.csv']
+         1111_lsy_s: 제외 ['11_이승연_ppg_green_part2.csv']
+         1111_pje_l: 제외 ['9_박정은_ppg_green_part2.csv']
+         1111_pje_s: 제외 ['11_박정은_ppg_green_part2.csv']
+         1113_hjw_l: 제외 ['9_한지원_ppg_green_part2.csv']
+         1113_hjw_s: 제외 ['11_한지원_ppg_green_part2.csv']
+         1113_hyb_l: 제외 ['9_황유빈_ppg_green_part2.csv']
+         1113_hyb_s: 제외 ['11_황유빈_ppg_green_part2.csv']
+         1113_lsh_l: 제외 ['9_이수현_ppg_green_part2.csv']
+         1113_lsh_s: 제외 ['11_이수현_ppg_green_part2.csv']
+         1113_yje_l: 제외 ['9_양지은_ppg_green_part2.csv']
+         1113_yje_s: 제외 ['11_양지은_ppg_green_part2.csv']
+         1114_syd_l: 제외 ['9_송영달_ppg_green_part2.csv']
+         1114_syd_s: 제외 ['11_송영달_ppg_green_part2.csv']
+         1115_yjh_l: 제외 ['9_윤지하_ppg_green_part2.csv']
+         1115_yjh_s: 제외 ['11_윤지하_ppg_green_part2.csv']
+         1116_gye_l: 제외 ['9_고영은_ppg_green_part2.csv']
+         1116_gye_s: 제외 ['11_고영은_ppg_green_part2.csv']
+         1116_pyn_l: 제외 ['9_지민_ppg_green_part2.csv']
+         1118_lje_l: 제외 ['9_이주은_ppg_green_part2.csv']
+         1118_lje_s: 제외 ['11_이주은_ppg_green_part2.csv']
+         1119_cdi_l: 제외 ['9_최다인_ppg_green_part2.csv']
+         1119_cdi_s: 제외 ['11_최다인_ppg_green_part2.csv']
+         1119_cjy_l: 제외 ['9_최지윤_ppg_green_part2.csv']
+         1119_cjy_s: 제외 ['11_최지윤_ppg_green_part2.csv']
+         1119_ghj_l: 제외 ['9_권현정_ppg_green_part2.csv']
+         1119_ghj_s: 제외 ['11_권현정_ppg_green_part2.csv']
+         1119_gyj_l: 제외 ['9_고예진_ppg_green_part2.csv']
+         1119_gyj_s: 제외 ['11_고예진_ppg_green_part2.csv']
+         1119_pjy_l: 제외 ['9_박주영_ppg_green_part2.csv']
+         1119_pjy_s: 제외 ['11_박주영_ppg_green_part2.csv']
+         1119_sys_l: 제외 ['9_심예솔_ppg_green_part2.csv']
+         1119_sys_s: 제외 ['11_심예솔_ppg_green_part2.csv']
+         1125_kjh_l: 제외 ['9_김재호_ppg_green_part2.csv']
+         1125_kjh_s: 제외 ['11_김재호_ppg_green_part2.csv']
+         1125_kty_l: 제외 ['9_강태욱_ppg_green_part2.csv']
+         1125_kty_s: 제외 ['11_강태욱_ppg_green_part2.csv']
+         1125_msj_l: 제외 ['9_민서진_ppg_green_part2.csv']
+         1125_msj_s: 제외 ['11_민서진_ppg_green_part2.csv']
+         1126_chy_l: 제외 ['9_추효영_ppg_green_part2.csv']
+         1126_chy_s: 제외 ['11_추효영_ppg_green_part2.csv']
+         1126_jsh_l: 제외 ['9_지수현_ppg_green_part2.csv']
+         1126_jsh_s: 제외 ['11_지수현_ppg_green_part2.csv']
+[info] full 파일만 있고 base cut이 없어 스킵: ['0904_희랑_숨참기_lay_연2', '0904_희랑_숨참기_stand_연2']
+[info] base cut만 있고 full 파일이 없어 스킵: ['0904_ahr_s', '0905_hjy_l']
+[INIT] matched 20 subject(s)
+
+===== [1/20] 0408_syj_l (query 후보: ['0408_syj_l_full.csv']) =====
+[ALIGN] 0408_syj_l: 0408_syj_l_full.csv
+[GT] 'base1' 정렬 완료: 89.3s ~ 179.2s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 314.0s ~ 404.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 544.7s ~ 634.7s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 179.3s ~ 224.2s (duration 45.0s)
+[GT] 'apnea2' 정렬 완료: 404.0s ~ 455.0s (duration 51.0s)
+[GT] 'apnea3' 정렬 완료: 634.7s ~ 692.7s (duration 58.0s)
+[BEATS] 0408_syj_l_full.csv: 904 beats (708s 신호, 11.6s 소요)
+[RESULT] 0408_syj_l base1:  beat balAcc  82.3%  chunk balAcc  86.7%
+[RESULT] 0408_syj_l base2:  beat balAcc  81.6%  chunk balAcc  85.1%
+[RESULT] 0408_syj_l base3:  beat balAcc  73.2%  chunk balAcc  80.0%
+
+===== [2/20] 0709_hjy_l (query 후보: ['9_지연_ppg_green_part1.csv']) =====
+[ALIGN] 0709_hjy_l: 9_지연_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 257.0s ~ 347.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 585.0s ~ 675.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 137.0s (duration 47.0s)
+[GT] 'apnea2' 정렬 완료: 347.0s ~ 405.0s (duration 58.0s)
+[GT] 'apnea3' 정렬 완료: 675.0s ~ 730.0s (duration 55.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_지연_ppg_green_part1.csv: 1331 beats (880s 신호, 15.7s 소요)
+[RESULT] 0709_hjy_l base1:  beat balAcc  69.6%  chunk balAcc  75.5%
+[RESULT] 0709_hjy_l base2:  beat balAcc  59.6%  chunk balAcc  62.5%
+[RESULT] 0709_hjy_l base3:  beat balAcc  64.5%  chunk balAcc  66.9%
+
+===== [3/20] 0721_cgg_l (query 후보: ['9_최광규_ppg_green_part1.csv']) =====
+[ALIGN] 0721_cgg_l: 9_최광규_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 330.0s ~ 420.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 704.0s ~ 794.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 150.0s (duration 60.0s)
+[GT] 'apnea2' 정렬 완료: 420.0s ~ 524.0s (duration 104.0s)
+[GT] 'apnea3' 정렬 완료: 794.0s ~ 906.0s (duration 112.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_최광규_ppg_green_part1.csv: 1387 beats (1056s 신호, 18.9s 소요)
+[RESULT] 0721_cgg_l base1:  beat balAcc  71.0%  chunk balAcc  73.0%
+[RESULT] 0721_cgg_l base2:  beat balAcc  68.9%  chunk balAcc  71.6%
+[RESULT] 0721_cgg_l base3:  beat balAcc  68.0%  chunk balAcc  68.9%
+
+===== [4/20] 0721_cgg_s (query 후보: ['11_최광규_ppg_green_part1.csv']) =====
+[ALIGN] 0721_cgg_s: 11_최광규_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 346.0s ~ 436.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 714.0s ~ 804.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 166.0s (duration 76.0s)
+[GT] 'apnea2' 정렬 완료: 436.0s ~ 534.0s (duration 98.0s)
+[GT] 'apnea3' 정렬 완료: 804.0s ~ 893.0s (duration 89.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 11_최광규_ppg_green_part1.csv: 1456 beats (1043s 신호, 18.4s 소요)
+[RESULT] 0721_cgg_s base1:  beat balAcc  60.9%  chunk balAcc  62.1%
+[RESULT] 0721_cgg_s base2:  beat balAcc  76.7%  chunk balAcc  77.3%
+[RESULT] 0721_cgg_s base3:  beat balAcc  59.0%  chunk balAcc  59.1%
+
+===== [5/20] 0902_hjy_s (query 후보: ['1_지연_ppg_green.csv']) =====
+[ALIGN] 0902_hjy_s: 1_지연_ppg_green.csv
+[GT] 'base1' 정렬 완료: 150.0s ~ 240.0s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 240.0s ~ 272.0s (duration 32.0s)
+[BEATS] 1_지연_ppg_green.csv: 456 beats (288s 신호, 5.2s 소요)
+[RESULT] 0902_hjy_s base1:  beat balAcc   N/A   chunk balAcc   N/A 
+
+===== [6/20] 0903_ogy_l (query 후보: ['1_긍요_ppg_green.csv']) =====
+[ALIGN] 0903_ogy_l: 1_긍요_ppg_green.csv
+[GT] 'base1' 정렬 완료: 206.5s ~ 296.4s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 296.5s ~ 334.4s (duration 38.0s)
+[BEATS] 1_긍요_ppg_green.csv: 418 beats (360s 신호, 4.1s 소요)
+[RESULT] 0903_ogy_l base1:  beat balAcc   N/A   chunk balAcc   N/A 
+
+===== [7/20] 0903_ogy_s (query 후보: ['1_긍요_ppg_green.csv']) =====
+[ALIGN] 0903_ogy_s: 1_긍요_ppg_green.csv
+[GT] 'base1' 정렬 완료: 147.1s ~ 237.1s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 237.1s ~ 270.1s (duration 33.0s)
+[BEATS] 1_긍요_ppg_green.csv: 357 beats (288s 신호, 3.4s 소요)
+[RESULT] 0903_ogy_s base1:  beat balAcc   N/A   chunk balAcc   N/A 
+
+===== [8/20] 0910_ahr_l (query 후보: ['1_희랑_ppg_green.csv']) =====
+[ALIGN] 0910_ahr_l: 1_희랑_ppg_green.csv
+[GT] 'base1' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base2' 정렬 완료: 273.0s ~ 363.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 458.0s ~ 548.0s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 213.0s (duration 33.0s)
+[GT] 'apnea2' 정렬 완료: 363.0s ~ 398.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 548.0s ~ 608.0s (duration 60.0s)
+[skip] 0910_ahr_l base1: 어떤 원본 파일에서도 정렬되지 않음
+[BEATS] 1_희랑_ppg_green.csv: 839 beats (672s 신호, 8.0s 소요)
+[RESULT] 0910_ahr_l base2:  beat balAcc  53.8%  chunk balAcc  59.0%
+[RESULT] 0910_ahr_l base3:  beat balAcc  61.6%  chunk balAcc  70.8%
+
+===== [9/20] 0910_kjm_l (query 후보: ['1_지민_ppg_green.csv']) =====
+[ALIGN] 0910_kjm_l: 1_지민_ppg_green.csv
+[GT] 'base1' 정렬 완료: 85.7s ~ 175.7s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 284.6s ~ 374.6s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 476.5s ~ 566.5s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 175.7s ~ 223.7s (duration 48.0s)
+[GT] 'apnea2' 정렬 완료: 374.6s ~ 415.6s (duration 41.0s)
+[GT] 'apnea3' 정렬 완료: 566.5s ~ 611.5s (duration 45.0s)
+[BEATS] 1_지민_ppg_green.csv: 851 beats (684s 신호, 7.9s 소요)
+[RESULT] 0910_kjm_l base1:  beat balAcc  80.1%  chunk balAcc  84.6%
+[RESULT] 0910_kjm_l base2:  beat balAcc  84.5%  chunk balAcc  88.5%
+[RESULT] 0910_kjm_l base3:  beat balAcc  76.1%  chunk balAcc  76.9%
+
+===== [10/20] 0911_pjy_l (query 후보: ['1_주연_ppg_green.csv']) =====
+[ALIGN] 0911_pjy_l: 1_주연_ppg_green.csv
+[GT] 'base1' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base2' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base3' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 370.0s ~ 411.0s (duration 41.0s)
+[GT] 'apnea3' 정렬 완료: 561.0s ~ 606.0s (duration 45.0s)
+[skip] 0911_pjy_l base1: 어떤 원본 파일에서도 정렬되지 않음
+[skip] 0911_pjy_l base2: 어떤 원본 파일에서도 정렬되지 않음
+[skip] 0911_pjy_l base3: 어떤 원본 파일에서도 정렬되지 않음
+
+===== [11/20] 0918_lyg_l (query 후보: ['9_유근요_ppg_green_part1.csv']) =====
+[ALIGN] 0918_lyg_l: 9_유근요_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 458.0s ~ 548.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 790.0s ~ 880.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 278.0s (duration 98.0s)
+[GT] 'apnea2' 정렬 완료: 548.0s ~ 610.0s (duration 62.0s)
+[GT] 'apnea3' 정렬 완료: 880.0s ~ 946.0s (duration 66.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_유근요_ppg_green_part1.csv: 1346 beats (1185s 신호, 14.8s 소요)
+[RESULT] 0918_lyg_l base1:  beat balAcc  66.3%  chunk balAcc  68.5%
+[RESULT] 0918_lyg_l base2:  beat balAcc  73.1%  chunk balAcc  77.8%
+[RESULT] 0918_lyg_l base3:  beat balAcc  55.5%  chunk balAcc  55.6%
+
+===== [12/20] 0918_lyg_s (query 후보: ['11_유근요_ppg_green_part1.csv']) =====
+[ALIGN] 0918_lyg_s: 11_유근요_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 399.0s ~ 489.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 717.0s ~ 807.0s (duration 90.0s)
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 219.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 489.0s ~ 537.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 807.0s ~ 846.0s (duration 39.0s)
+[BEATS] 11_유근요_ppg_green_part1.csv: 1276 beats (918s 신호, 11.7s 소요)
+[RESULT] 0918_lyg_s base1:  beat balAcc  43.3%  chunk balAcc  38.8%
+[RESULT] 0918_lyg_s base2:  beat balAcc  42.4%  chunk balAcc  42.1%
+[RESULT] 0918_lyg_s base3:  beat balAcc  48.6%  chunk balAcc  50.0%
+
+===== [13/20] 1105_nmk_l (query 후보: ['9_나민경_ppg_green_part1.csv']) =====
+[ALIGN] 1105_nmk_l: 9_나민경_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 420.0s ~ 510.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 720.0s ~ 810.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 213.0s (duration 33.0s)
+[GT] 'apnea2' 정렬 완료: 510.0s ~ 540.0s (duration 30.0s)
+[GT] 'apnea3' 정렬 완료: 810.0s ~ 840.0s (duration 30.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_나민경_ppg_green_part1.csv: 1360 beats (990s 신호, 15.0s 소요)
+[RESULT] 1105_nmk_l base1:  beat balAcc  43.8%  chunk balAcc  51.2%
+[RESULT] 1105_nmk_l base2:  beat balAcc  55.2%  chunk balAcc  58.3%
+[RESULT] 1105_nmk_l base3:  beat balAcc  56.0%  chunk balAcc  58.3%
+
+===== [14/20] 1105_nmk_s (query 후보: ['11_나민경_ppg_green_part1.csv']) =====
+[ALIGN] 1105_nmk_s: 11_나민경_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 385.0s ~ 475.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 679.0s ~ 769.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 205.0s (duration 25.0s)
+[GT] 'apnea2' 정렬 완료: 475.0s ~ 499.0s (duration 24.0s)
+[GT] 'apnea3' 정렬 완료: 769.0s ~ 801.0s (duration 32.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 11_나민경_ppg_green_part1.csv: 1325 beats (891s 신호, 13.1s 소요)
+[RESULT] 1105_nmk_s base1:  beat balAcc  39.0%  chunk balAcc  42.3%
+[RESULT] 1105_nmk_s base2:  beat balAcc  42.8%  chunk balAcc  46.3%
+[RESULT] 1105_nmk_s base3:  beat balAcc  46.8%  chunk balAcc  46.3%
+
+===== [15/20] 1111_lsy_l (query 후보: ['9_이승연_ppg_green_part1.csv']) =====
+[ALIGN] 1111_lsy_l: 9_이승연_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 380.0s ~ 470.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 668.0s ~ 758.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 200.0s (duration 20.0s)
+[GT] 'apnea2' 정렬 완료: 470.0s ~ 488.0s (duration 18.0s)
+[GT] 'apnea3' 정렬 완료: 758.0s ~ 778.0s (duration 20.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_이승연_ppg_green_part1.csv: 1134 beats (928s 신호, 12.7s 소요)
+[RESULT] 1111_lsy_l base1:  beat balAcc  36.7%  chunk balAcc   N/A 
+[RESULT] 1111_lsy_l base2:  beat balAcc  48.8%  chunk balAcc   N/A 
+[RESULT] 1111_lsy_l base3:  beat balAcc  50.0%  chunk balAcc   N/A 
+
+===== [16/20] 1111_lsy_s (query 후보: ['11_이승연_ppg_green_part1.csv']) =====
+[ALIGN] 1111_lsy_s: 11_이승연_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 377.0s ~ 467.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 672.0s ~ 762.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 197.0s (duration 17.0s)
+[GT] 'apnea2' 정렬 완료: 467.0s ~ 492.0s (duration 25.0s)
+[GT] 'apnea3' 정렬 완료: 762.0s ~ 784.0s (duration 22.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 11_이승연_ppg_green_part1.csv: 1236 beats (934s 신호, 11.4s 소요)
+[RESULT] 1111_lsy_s base1:  beat balAcc  50.0%  chunk balAcc  50.0%
+[RESULT] 1111_lsy_s base2:  beat balAcc  50.0%  chunk balAcc  50.0%
+[RESULT] 1111_lsy_s base3:  beat balAcc  50.0%  chunk balAcc  50.0%
+
+===== [17/20] 1116_gye_l (query 후보: ['9_고영은_ppg_green_part1.csv']) =====
+[ALIGN] 1116_gye_l: 9_고영은_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 397.0s ~ 487.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 699.0s ~ 789.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 217.0s (duration 37.0s)
+[GT] 'apnea2' 정렬 완료: 487.0s ~ 519.0s (duration 32.0s)
+[GT] 'apnea3' 정렬 완료: 789.0s ~ 824.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_고영은_ppg_green_part1.csv: 1014 beats (974s 신호, 10.7s 소요)
+[RESULT] 1116_gye_l base1:  beat balAcc  53.8%  chunk balAcc  62.5%
+[RESULT] 1116_gye_l base2:  beat balAcc  53.9%  chunk balAcc  64.6%
+[RESULT] 1116_gye_l base3:  beat balAcc  66.9%  chunk balAcc  75.0%
+
+===== [18/20] 1116_gye_s (query 후보: ['11_고영은_ppg_green_part1.csv']) =====
+[ALIGN] 1116_gye_s: 11_고영은_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 395.0s ~ 485.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 705.0s ~ 795.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 213.0s (duration 33.0s)
+[GT] 'apnea2' 정렬 완료: 485.0s ~ 525.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 795.0s ~ 829.0s (duration 34.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 11_고영은_ppg_green_part1.csv: 1218 beats (979s 신호, 11.4s 소요)
+[RESULT] 1116_gye_s base1:  beat balAcc  83.9%  chunk balAcc  81.7%
+[RESULT] 1116_gye_s base2:  beat balAcc  84.7%  chunk balAcc  85.6%
+[RESULT] 1116_gye_s base3:  beat balAcc  89.1%  chunk balAcc  87.5%
+
+===== [19/20] 1119_sys_l (query 후보: ['9_심예솔_ppg_green_part1.csv']) =====
+[ALIGN] 1119_sys_l: 9_심예솔_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 388.0s ~ 478.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 684.0s ~ 774.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 208.0s (duration 28.0s)
+[GT] 'apnea2' 정렬 완료: 478.0s ~ 504.0s (duration 26.0s)
+[GT] 'apnea3' 정렬 완료: 774.0s ~ 810.0s (duration 36.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 9_심예솔_ppg_green_part1.csv: 1125 beats (960s 신호, 11.5s 소요)
+[RESULT] 1119_sys_l base1:  beat balAcc  69.2%  chunk balAcc  70.0%
+[RESULT] 1119_sys_l base2:  beat balAcc  50.0%  chunk balAcc  50.0%
+[RESULT] 1119_sys_l base3:  beat balAcc  50.0%  chunk balAcc  50.0%
+
+===== [20/20] 1119_sys_s (query 후보: ['11_심예솔_ppg_green_part1.csv']) =====
+[ALIGN] 1119_sys_s: 11_심예솔_ppg_green_part1.csv
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 389.0s ~ 479.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 694.0s ~ 784.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 209.0s (duration 29.0s)
+[GT] 'apnea2' 정렬 완료: 479.0s ~ 514.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 784.0s ~ 823.0s (duration 39.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[BEATS] 11_심예솔_ppg_green_part1.csv: 1531 beats (970s 신호, 12.3s 소요)
+[RESULT] 1119_sys_s base1:  beat balAcc  59.7%  chunk balAcc  50.0%
+[RESULT] 1119_sys_s base2:  beat balAcc  51.5%  chunk balAcc  46.3%
+[RESULT] 1119_sys_s base3:  beat balAcc  58.2%  chunk balAcc  48.1%
+
+==============================================================================================================
+subject                  calib    beatBA   AUC chunkBA
+--------------------------------------------------------------------------------------------------------------
+0408_syj_l               base1     82.3%  0.96   86.7%
+0408_syj_l               base2     81.6%  0.91   85.1%
+0408_syj_l               base3     73.2%  0.94   80.0%
+0709_hjy_l               base1     69.6%  0.79   75.5%
+0709_hjy_l               base2     59.6%  0.92   62.5%
+0709_hjy_l               base3     64.5%  0.75   66.9%
+0721_cgg_l               base1     71.0%  0.66   73.0%
+0721_cgg_l               base2     68.9%  0.77   71.6%
+0721_cgg_l               base3     68.0%  0.78   68.9%
+0721_cgg_s               base1     60.9%  0.81   62.1%
+0721_cgg_s               base2     76.7%  0.89   77.3%
+0721_cgg_s               base3     59.0%  0.68   59.1%
+0902_hjy_s               base1      N/A    N/A    N/A 
+0903_ogy_l               base1      N/A    N/A    N/A 
+0903_ogy_s               base1      N/A    N/A    N/A 
+0910_ahr_l               base2     53.8%  0.70   59.0%
+0910_ahr_l               base3     61.6%  0.67   70.8%
+0910_kjm_l               base1     80.1%  0.96   84.6%
+0910_kjm_l               base2     84.5%  0.99   88.5%
+0910_kjm_l               base3     76.1%  0.99   76.9%
+0918_lyg_l               base1     66.3%  0.85   68.5%
+0918_lyg_l               base2     73.1%  0.89   77.8%
+0918_lyg_l               base3     55.5%  0.92   55.6%
+0918_lyg_s               base1     43.3%  0.41   38.8%
+0918_lyg_s               base2     42.4%  0.41   42.1%
+0918_lyg_s               base3     48.6%  0.52   50.0%
+1105_nmk_l               base1     43.8%  0.54   51.2%
+1105_nmk_l               base2     55.2%  0.80   58.3%
+1105_nmk_l               base3     56.0%  0.62   58.3%
+1105_nmk_s               base1     39.0%  0.44   42.3%
+1105_nmk_s               base2     42.8%  0.39   46.3%
+1105_nmk_s               base3     46.8%  0.40   46.3%
+1111_lsy_l               base1     36.7%  0.42    N/A 
+1111_lsy_l               base2     48.8%  0.58    N/A 
+1111_lsy_l               base3     50.0%  0.60    N/A 
+1111_lsy_s               base1     50.0%  0.70   50.0%
+1111_lsy_s               base2     50.0%  0.70   50.0%
+1111_lsy_s               base3     50.0%  0.54   50.0%
+1116_gye_l               base1     53.8%  0.61   62.5%
+1116_gye_l               base2     53.9%  0.74   64.6%
+1116_gye_l               base3     66.9%  0.81   75.0%
+1116_gye_s               base1     83.9%  0.88   81.7%
+1116_gye_s               base2     84.7%  0.88   85.6%
+1116_gye_s               base3     89.1%  0.93   87.5%
+1119_sys_l               base1     69.2%  0.96   70.0%
+1119_sys_l               base2     50.0%  0.96   50.0%
+1119_sys_l               base3     50.0%  0.93   50.0%
+1119_sys_s               base1     59.7%  0.62   50.0%
+1119_sys_s               base2     51.5%  0.31   46.3%
+1119_sys_s               base3     58.2%  0.36   48.1%
+--------------------------------------------------------------------------------------------------------------
+[subject별 beat_bal_acc 분포] (range가 클수록 calibration 선택에 민감)
+            count    min    max   mean  range
+subject                                      
+0408_syj_l      3  0.732  0.823  0.790  0.091
+0709_hjy_l      3  0.596  0.696  0.646  0.100
+0721_cgg_l      3  0.680  0.710  0.693  0.031
+0721_cgg_s      3  0.590  0.767  0.655  0.177
+0902_hjy_s      0    NaN    NaN    NaN    NaN
+0903_ogy_l      0    NaN    NaN    NaN    NaN
+0903_ogy_s      0    NaN    NaN    NaN    NaN
+0910_ahr_l      2  0.538  0.616  0.577  0.077
+0910_kjm_l      3  0.761  0.845  0.802  0.084
+0918_lyg_l      3  0.555  0.731  0.650  0.176
+0918_lyg_s      3  0.424  0.486  0.448  0.062
+1105_nmk_l      3  0.438  0.560  0.517  0.122
+1105_nmk_s      3  0.390  0.468  0.429  0.078
+1111_lsy_l      3  0.367  0.500  0.452  0.133
+1111_lsy_s      3  0.500  0.500  0.500  0.000
+1116_gye_l      3  0.538  0.669  0.582  0.132
+1116_gye_s      3  0.839  0.891  0.859  0.052
+1119_sys_l      3  0.500  0.692  0.564  0.192
+1119_sys_s      3  0.515  0.597  0.565  0.081
+==============================================================================================================
+calibration 50개 평가, 스킵 4개, 총 308s
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold3\sweep\calib_sweep_all.csv
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold3\sweep\calib_sweep_segments_all.csv
+Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\fold3\sweep\calib_sweep_skipped.csv

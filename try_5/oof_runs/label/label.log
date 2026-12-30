@@ -1,0 +1,40 @@
+C:\Users\user\PycharmProjects\hello\.venv\Scripts\python.exe C:\Users\user\PycharmProjects\step2_calib_model\2_cali_label.py --sweep_csv C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\sweep\calib_sweep_all.csv --tags oof --metric chunk_bal_acc --label_rule absolute --outdir C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\label
+
+  File "C:\Users\user\PycharmProjects\hello\.venv\lib\site-packages\joblib\externals\loky\backend\context.py", line 199, in _count_physical_cores
+    cpu_info = subprocess.run(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1456, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+
+====================================================================================================
+[oof] C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\sweep\calib_sweep_all.csv
+[oof] metric = chunk_bal_acc, 라벨링 대상 271 / 전체 290
+[oof] 절대 기준 (gmm): good >= 0.744, bad <= 0.642
+[oof]   GMM 성분 평균 0.532 / 0.823, BIC 1성분 -161.4 vs 2성분 -171.7 -> 2봉
+[oof] 상대 기준: subject 최고값 대비 차이 <= 0.05 good, >= 0.15 bad
+[oof] 라벨 (absolute): good 83, ambiguous 43, bad 145, excluded 19
+[oof] abs x rel 교차표 (라벨링 대상만):
+rel_label  ambiguous  bad  good
+abs_label                      
+ambiguous         14    4    25
+bad               39   30    76
+good              23    2    58
+[oof] final_label x posture (자세에 따라 한쪽으로 쏠리면 라벨이 자세를 반영하는 것일 수 있음):
+posture       l   s
+final_label        
+ambiguous    29  14
+bad          75  70
+excluded      9  10
+good         54  29
+[oof] good vs bad calibration 통계 차이 상위 6개 (탐색용 — 같은 사람 행이 독립이 아니라 p는 낙관적):
+                 stat  median_good  median_bad  separation  mannwhitney_p
+       ref_mu_FO_SP_s       0.4847      0.4182      0.4545         0.0000
+       ref_cv_FO_SP_s       0.1001      0.1571      0.3597         0.0000
+ref_cv_Downstroke_vel       0.1377      0.2120      0.3409         0.0000
+          ref_hr_mean      75.7642     84.9767      0.2966         0.0002
+        ref_mu_HR_bpm      75.4430     84.6246      0.2957         0.0002
+          ref_mu_RR_s       0.7917      0.7083      0.2817         0.0004
+[oof] Saved: C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\label\oof

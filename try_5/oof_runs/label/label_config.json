@@ -1,0 +1,32 @@
+{
+  "args": {
+    "sweep_csv": [
+      "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\sweep\\calib_sweep_all.csv"
+    ],
+    "tags": [
+      "oof"
+    ],
+    "outdir": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\label",
+    "metric": "chunk_bal_acc",
+    "lower_is_better": false,
+    "threshold_method": "gmm",
+    "gmm_conf": 0.8,
+    "min_n_gmm": 15,
+    "band": 0.05,
+    "q_good": 0.3,
+    "q_bad": 0.3,
+    "good_thr": null,
+    "bad_thr": null,
+    "rel_good": 0.05,
+    "rel_bad": 0.15,
+    "label_rule": "absolute",
+    "bad_if_false_sos": false,
+    "min_eval_base_segs": 1,
+    "min_eval_apnea_segs": 1,
+    "min_eval_beats": 30,
+    "seed": 0
+  },
+  "tags": [
+    "oof"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "labels_csv": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\calib_final_model\\labels_all.csv",
+  "label_col": "final_label",
+  "features_csv": null,
+  "segments_data_root": "C:\\Users\\user\\PycharmProjects\\0211_pyppg_숨참기 알고리즘\\watch7_pyppgdb_algorithm",
+  "test_module": "C:\\Users\\user\\PycharmProjects\\step2_calib_model\\beat_accuracy_real_test.py",
+  "features": [
+    "FO_SP_s__mean",
+    "FO_SP_s__cv",
+    "SP_DN_s__cv",
+    "Amp_SP__mean"
+  ],
+  "single_feature": "FO_SP_s__cv",
+  "C_grid": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "threshold_mode": "balanced",
+  "target": 0.8,
+  "threshold": null,
+  "min_beats": 20,
+  "n_boot": 2000,
+  "seed": 0,
+  "outdir": "C:\\Users\\user\\PycharmProjects\\model_improvement\\try_5\\oof_runs\\calib_final_model"
+}

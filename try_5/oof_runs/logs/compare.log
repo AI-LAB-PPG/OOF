@@ -1,0 +1,1341 @@
+C:\Users\user\PycharmProjects\hello\.venv\Scripts\python.exe C:\Users\user\PycharmProjects\model_improvement\compare_models.py --test_root C:\Users\user\PycharmProjects\model_improvement\try_5\final_test_data --gt_root "C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm" --outdir C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\compare --model step1=C:\Users\user\PycharmProjects\step1_apnea_model\output_train\best_c_stream_change_model.pt --model train_all=C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\baseline_model\best_c_stream_change_model.pt --model oof_hybrid=C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\step3_model\best_c_stream_change_model.pt
+
+[MODULE] beat  = C:\Users\user\PycharmProjects\model_improvement\beat_accuracy_real_test.py
+[MODULE] chunk = C:\Users\user\PycharmProjects\model_improvement\chunk_accuracy_real_test.py
+[DATA] test 파일 30개, GT 매칭 30개
+
+######## model [step1] C:\Users\user\PycharmProjects\step1_apnea_model\output_train\best_c_stream_change_model.pt  (context 20, threshold 0.650)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 313.0s ~ 403.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 618.0s ~ 708.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 133.0s (duration 43.0s)
+[GT] 'apnea2' 정렬 완료: 403.0s ~ 438.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 708.0s ~ 737.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 797.0s 전체를 test
+  [  1/30] 0713_phr_l       beat bal 0.735  chunk bal 0.812  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 460.0s ~ 550.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 118.0s (duration 28.0s)
+[GT] 'apnea2' 정렬 완료: 550.0s ~ 579.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 878.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [  2/30] 0713_phr_s       beat bal 0.532  chunk bal 0.567  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 300.0s ~ 390.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 613.0s ~ 703.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 110.0s (duration 20.0s)
+[GT] 'apnea2' 정렬 완료: 390.0s ~ 433.0s (duration 43.0s)
+[GT] 'apnea3' 정렬 완료: 703.0s ~ 741.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 831.0s 전체를 test
+  [  3/30] 0715_cis_l       beat bal 0.533  chunk bal 0.553  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 301.0s ~ 391.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 604.0s ~ 694.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 391.0s ~ 424.0s (duration 33.0s)
+[GT] 'apnea3' 정렬 완료: 694.0s ~ 725.0s (duration 31.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 785.0s 전체를 test
+  [  4/30] 0715_cis_s       beat bal 0.469  chunk bal 0.481  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 263.0s ~ 353.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 113.0s (duration 23.0s)
+[GT] 'apnea2' 정렬 완료: 353.0s ~ 382.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 710.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 770.0s 전체를 test
+  [  5/30] 0715_ldg_l       beat bal 0.419  chunk bal 0.423  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 412.0s (duration 28.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 717.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 777.0s 전체를 test
+  [  6/30] 0715_ldg_s       beat bal 0.649  chunk bal 0.694  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 615.0s ~ 705.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 435.0s (duration 51.0s)
+[GT] 'apnea3' 정렬 완료: 705.0s ~ 742.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 802.0s 전체를 test
+  [  7/30] 0716_jyb_l       beat bal 0.486  chunk bal 0.481  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 305.0s ~ 395.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 610.0s ~ 700.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 125.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 395.0s ~ 430.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 700.0s ~ 728.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 788.0s 전체를 test
+  [  8/30] 0716_jyb_s       beat bal 0.569  chunk bal 0.581  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 631.0s ~ 721.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 451.0s (duration 50.0s)
+[GT] 'apnea3' 정렬 완료: 721.0s ~ 775.0s (duration 54.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 835.0s 전체를 test
+  [  9/30] 0723_kkw_l       beat bal 0.605  chunk bal 0.585  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 309.0s ~ 399.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 625.0s ~ 715.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 129.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 399.0s ~ 445.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 715.0s ~ 766.0s (duration 51.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 826.0s 전체를 test
+  [ 10/30] 0723_kkw_s       beat bal 0.358  chunk bal 0.346  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 448.0s (duration 47.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 780.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 840.0s 전체를 test
+  [ 11/30] 0821_khj_l       beat bal 0.717  chunk bal 0.775  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 306.0s ~ 396.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 139.0s (duration 49.0s)
+[GT] 'apnea2' 정렬 완료: 396.0s ~ 448.0s (duration 52.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 757.0s (duration 39.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 817.0s 전체를 test
+  [ 12/30] 0821_khj_s       beat bal 0.785  chunk bal 0.754  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 414.0s ~ 504.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 771.0s ~ 861.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 234.0s (duration 54.0s)
+[GT] 'apnea2' 정렬 완료: 504.0s ~ 591.0s (duration 87.0s)
+[GT] 'apnea3' 정렬 완료: 861.0s ~ 917.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1072.0s 전체를 test
+  [ 13/30] 1030_jdh_l       beat bal 0.795  chunk bal 0.809  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 381.0s ~ 471.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 698.0s ~ 788.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 471.0s ~ 508.0s (duration 37.0s)
+[GT] 'apnea3' 정렬 완료: 788.0s ~ 825.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 945.0s 전체를 test
+  [ 14/30] 1030_jdh_s       beat bal 0.766  chunk bal 0.850  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 420.0s ~ 510.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 150.0s (duration 60.0s)
+[GT] 'apnea2' 정렬 완료: 510.0s ~ 579.0s (duration 69.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 936.0s (duration 87.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1036.0s 전체를 test
+  [ 15/30] 1102_jty_l       beat bal 0.474  chunk bal 0.463  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 424.0s ~ 514.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 789.0s ~ 879.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 244.0s (duration 64.0s)
+[GT] 'apnea2' 정렬 완료: 514.0s ~ 609.0s (duration 95.0s)
+[GT] 'apnea3' 정렬 완료: 879.0s ~ 938.0s (duration 59.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 998.0s 전체를 test
+  [ 16/30] 1102_jty_s       beat bal 0.588  chunk bal 0.610  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 710.0s ~ 800.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 530.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 800.0s ~ 865.0s (duration 65.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 925.0s 전체를 test
+  [ 17/30] 1104_khw_l       beat bal 0.884  chunk bal 0.914  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 707.0s ~ 797.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 527.0s (duration 36.0s)
+[GT] 'apnea3' 정렬 완료: 797.0s ~ 839.0s (duration 42.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 899.0s 전체를 test
+  [ 18/30] 1104_khw_s       beat bal 0.893  chunk bal 0.938  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 399.0s ~ 489.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 709.0s ~ 799.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 219.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 489.0s ~ 529.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 799.0s ~ 837.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 897.0s 전체를 test
+  [ 19/30] 1105_pdm_l       beat bal 0.473  chunk bal 0.475  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 395.0s ~ 485.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 695.0s ~ 785.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 215.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 485.0s ~ 515.0s (duration 30.0s)
+[GT] 'apnea3' 정렬 완료: 785.0s ~ 820.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 880.0s 전체를 test
+  [ 20/30] 1105_pdm_s       beat bal 0.592  chunk bal 0.550  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 429.0s ~ 519.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 774.0s ~ 864.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 249.0s (duration 69.0s)
+[GT] 'apnea2' 정렬 완료: 519.0s ~ 594.0s (duration 75.0s)
+[GT] 'apnea3' 정렬 완료: 864.0s ~ 942.0s (duration 78.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1002.0s 전체를 test
+  [ 21/30] 1108_hmw_l       beat bal 0.906  chunk bal 0.916  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 425.0s ~ 515.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 760.0s ~ 850.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 245.0s (duration 65.0s)
+[GT] 'apnea2' 정렬 완료: 515.0s ~ 580.0s (duration 65.0s)
+[GT] 'apnea3' 정렬 완료: 850.0s ~ 918.0s (duration 68.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 978.0s 전체를 test
+  [ 22/30] 1108_hmw_s       beat bal 0.800  chunk bal 0.832  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 725.0s ~ 815.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 545.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 815.0s ~ 871.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 931.0s 전체를 test
+  [ 23/30] 1111_pje_l       beat bal 0.459  chunk bal 0.468  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 408.0s ~ 498.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 724.0s ~ 814.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 228.0s (duration 48.0s)
+[GT] 'apnea2' 정렬 완료: 498.0s ~ 544.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 814.0s ~ 869.0s (duration 55.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 929.0s 전체를 test
+  [ 24/30] 1111_pje_s       beat bal 0.468  chunk bal 0.540  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 387.0s ~ 477.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 699.0s ~ 789.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 207.0s (duration 27.0s)
+[GT] 'apnea2' 정렬 완료: 477.0s ~ 519.0s (duration 42.0s)
+[GT] 'apnea3' 정렬 완료: 789.0s ~ 838.0s (duration 49.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 898.0s 전체를 test
+  [ 25/30] 1113_hjw_l       beat bal 0.817  chunk bal 0.825  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 391.0s ~ 481.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 690.0s ~ 780.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 481.0s ~ 510.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 780.0s ~ 800.0s (duration 20.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [ 26/30] 1113_hjw_s       beat bal 0.434  chunk bal 0.341  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 428.0s ~ 518.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 746.0s ~ 836.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 518.0s ~ 566.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 836.0s ~ 880.0s (duration 44.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 940.0s 전체를 test
+  [ 27/30] 1119_pjy_l       beat bal 0.560  chunk bal 0.583  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 718.0s ~ 808.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 538.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 808.0s ~ 855.0s (duration 47.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 915.0s 전체를 test
+  [ 28/30] 1119_pjy_s       beat bal 0.419  chunk bal 0.362  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 396.0s ~ 486.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 721.0s ~ 811.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 216.0s (duration 36.0s)
+[GT] 'apnea2' 정렬 완료: 486.0s ~ 541.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 811.0s ~ 854.0s (duration 43.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 914.0s 전체를 test
+  [ 29/30] 1125_kjh_l       beat bal 0.663  chunk bal 0.654  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 715.0s ~ 805.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 535.0s (duration 44.0s)
+[GT] 'apnea3' 정렬 완료: 805.0s ~ 867.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 960.0s 전체를 test
+  [ 30/30] 1125_kjh_s       beat bal 0.667  chunk bal 0.698  (cali:cali)
+
+######## model [train_all] C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\baseline_model\best_c_stream_change_model.pt  (context 20, threshold 0.550)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 313.0s ~ 403.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 618.0s ~ 708.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 133.0s (duration 43.0s)
+[GT] 'apnea2' 정렬 완료: 403.0s ~ 438.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 708.0s ~ 737.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 797.0s 전체를 test
+  [  1/30] 0713_phr_l       beat bal 0.772  chunk bal 0.875  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 460.0s ~ 550.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 118.0s (duration 28.0s)
+[GT] 'apnea2' 정렬 완료: 550.0s ~ 579.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 878.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [  2/30] 0713_phr_s       beat bal 0.562  chunk bal 0.587  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 300.0s ~ 390.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 613.0s ~ 703.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 110.0s (duration 20.0s)
+[GT] 'apnea2' 정렬 완료: 390.0s ~ 433.0s (duration 43.0s)
+[GT] 'apnea3' 정렬 완료: 703.0s ~ 741.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 831.0s 전체를 test
+  [  3/30] 0715_cis_l       beat bal 0.463  chunk bal 0.444  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 301.0s ~ 391.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 604.0s ~ 694.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 391.0s ~ 424.0s (duration 33.0s)
+[GT] 'apnea3' 정렬 완료: 694.0s ~ 725.0s (duration 31.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 785.0s 전체를 test
+  [  4/30] 0715_cis_s       beat bal 0.500  chunk bal 0.500  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 263.0s ~ 353.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 113.0s (duration 23.0s)
+[GT] 'apnea2' 정렬 완료: 353.0s ~ 382.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 710.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 770.0s 전체를 test
+  [  5/30] 0715_ldg_l       beat bal 0.563  chunk bal 0.442  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 412.0s (duration 28.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 717.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 777.0s 전체를 test
+  [  6/30] 0715_ldg_s       beat bal 0.704  chunk bal 0.875  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 615.0s ~ 705.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 435.0s (duration 51.0s)
+[GT] 'apnea3' 정렬 완료: 705.0s ~ 742.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 802.0s 전체를 test
+  [  7/30] 0716_jyb_l       beat bal 0.483  chunk bal 0.426  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 305.0s ~ 395.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 610.0s ~ 700.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 125.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 395.0s ~ 430.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 700.0s ~ 728.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 788.0s 전체를 test
+  [  8/30] 0716_jyb_s       beat bal 0.500  chunk bal 0.500  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 631.0s ~ 721.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 451.0s (duration 50.0s)
+[GT] 'apnea3' 정렬 완료: 721.0s ~ 775.0s (duration 54.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 835.0s 전체를 test
+  [  9/30] 0723_kkw_l       beat bal 0.639  chunk bal 0.679  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 309.0s ~ 399.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 625.0s ~ 715.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 129.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 399.0s ~ 445.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 715.0s ~ 766.0s (duration 51.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 826.0s 전체를 test
+  [ 10/30] 0723_kkw_s       beat bal 0.456  chunk bal 0.442  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 448.0s (duration 47.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 780.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 840.0s 전체를 test
+  [ 11/30] 0821_khj_l       beat bal 0.750  chunk bal 0.788  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 306.0s ~ 396.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 139.0s (duration 49.0s)
+[GT] 'apnea2' 정렬 완료: 396.0s ~ 448.0s (duration 52.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 757.0s (duration 39.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 817.0s 전체를 test
+  [ 12/30] 0821_khj_s       beat bal 0.750  chunk bal 0.751  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 414.0s ~ 504.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 771.0s ~ 861.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 234.0s (duration 54.0s)
+[GT] 'apnea2' 정렬 완료: 504.0s ~ 591.0s (duration 87.0s)
+[GT] 'apnea3' 정렬 완료: 861.0s ~ 917.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1072.0s 전체를 test
+  [ 13/30] 1030_jdh_l       beat bal 0.809  chunk bal 0.852  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 381.0s ~ 471.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 698.0s ~ 788.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 471.0s ~ 508.0s (duration 37.0s)
+[GT] 'apnea3' 정렬 완료: 788.0s ~ 825.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 945.0s 전체를 test
+  [ 14/30] 1030_jdh_s       beat bal 0.815  chunk bal 0.812  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 420.0s ~ 510.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 150.0s (duration 60.0s)
+[GT] 'apnea2' 정렬 완료: 510.0s ~ 579.0s (duration 69.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 936.0s (duration 87.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1036.0s 전체를 test
+  [ 15/30] 1102_jty_l       beat bal 0.489  chunk bal 0.481  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 424.0s ~ 514.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 789.0s ~ 879.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 244.0s (duration 64.0s)
+[GT] 'apnea2' 정렬 완료: 514.0s ~ 609.0s (duration 95.0s)
+[GT] 'apnea3' 정렬 완료: 879.0s ~ 938.0s (duration 59.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 998.0s 전체를 test
+  [ 16/30] 1102_jty_s       beat bal 0.556  chunk bal 0.553  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 710.0s ~ 800.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 530.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 800.0s ~ 865.0s (duration 65.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 925.0s 전체를 test
+  [ 17/30] 1104_khw_l       beat bal 0.898  chunk bal 0.904  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 707.0s ~ 797.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 527.0s (duration 36.0s)
+[GT] 'apnea3' 정렬 완료: 797.0s ~ 839.0s (duration 42.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 899.0s 전체를 test
+  [ 18/30] 1104_khw_s       beat bal 0.959  chunk bal 1.000  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 399.0s ~ 489.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 709.0s ~ 799.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 219.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 489.0s ~ 529.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 799.0s ~ 837.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 897.0s 전체를 test
+  [ 19/30] 1105_pdm_l       beat bal 0.717  chunk bal 0.800  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 395.0s ~ 485.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 695.0s ~ 785.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 215.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 485.0s ~ 515.0s (duration 30.0s)
+[GT] 'apnea3' 정렬 완료: 785.0s ~ 820.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 880.0s 전체를 test
+  [ 20/30] 1105_pdm_s       beat bal 0.761  chunk bal 0.800  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 429.0s ~ 519.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 774.0s ~ 864.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 249.0s (duration 69.0s)
+[GT] 'apnea2' 정렬 완료: 519.0s ~ 594.0s (duration 75.0s)
+[GT] 'apnea3' 정렬 완료: 864.0s ~ 942.0s (duration 78.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1002.0s 전체를 test
+  [ 21/30] 1108_hmw_l       beat bal 0.882  chunk bal 0.875  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 425.0s ~ 515.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 760.0s ~ 850.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 245.0s (duration 65.0s)
+[GT] 'apnea2' 정렬 완료: 515.0s ~ 580.0s (duration 65.0s)
+[GT] 'apnea3' 정렬 완료: 850.0s ~ 918.0s (duration 68.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 978.0s 전체를 test
+  [ 22/30] 1108_hmw_s       beat bal 0.547  chunk bal 0.609  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 725.0s ~ 815.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 545.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 815.0s ~ 871.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 931.0s 전체를 test
+  [ 23/30] 1111_pje_l       beat bal 0.560  chunk bal 0.600  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 408.0s ~ 498.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 724.0s ~ 814.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 228.0s (duration 48.0s)
+[GT] 'apnea2' 정렬 완료: 498.0s ~ 544.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 814.0s ~ 869.0s (duration 55.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 929.0s 전체를 test
+  [ 24/30] 1111_pje_s       beat bal 0.512  chunk bal 0.474  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 387.0s ~ 477.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 699.0s ~ 789.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 207.0s (duration 27.0s)
+[GT] 'apnea2' 정렬 완료: 477.0s ~ 519.0s (duration 42.0s)
+[GT] 'apnea3' 정렬 완료: 789.0s ~ 838.0s (duration 49.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 898.0s 전체를 test
+  [ 25/30] 1113_hjw_l       beat bal 0.828  chunk bal 0.913  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 391.0s ~ 481.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 690.0s ~ 780.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 481.0s ~ 510.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 780.0s ~ 800.0s (duration 20.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [ 26/30] 1113_hjw_s       beat bal 0.465  chunk bal 0.390  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 428.0s ~ 518.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 746.0s ~ 836.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 518.0s ~ 566.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 836.0s ~ 880.0s (duration 44.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 940.0s 전체를 test
+  [ 27/30] 1119_pjy_l       beat bal 0.734  chunk bal 0.750  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 718.0s ~ 808.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 538.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 808.0s ~ 855.0s (duration 47.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 915.0s 전체를 test
+  [ 28/30] 1119_pjy_s       beat bal 0.802  chunk bal 0.839  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 396.0s ~ 486.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 721.0s ~ 811.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 216.0s (duration 36.0s)
+[GT] 'apnea2' 정렬 완료: 486.0s ~ 541.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 811.0s ~ 854.0s (duration 43.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 914.0s 전체를 test
+  [ 29/30] 1125_kjh_l       beat bal 0.698  chunk bal 0.692  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 715.0s ~ 805.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 535.0s (duration 44.0s)
+[GT] 'apnea3' 정렬 완료: 805.0s ~ 867.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 960.0s 전체를 test
+  [ 30/30] 1125_kjh_s       beat bal 0.471  chunk bal 0.496  (cali:cali)
+
+######## model [oof_hybrid] C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\step3_model\best_c_stream_change_model.pt  (context 20, threshold 0.530)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 313.0s ~ 403.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 618.0s ~ 708.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 133.0s (duration 43.0s)
+[GT] 'apnea2' 정렬 완료: 403.0s ~ 438.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 708.0s ~ 737.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 797.0s 전체를 test
+  [  1/30] 0713_phr_l       beat bal 0.833  chunk bal 0.938  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0713_phr_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 460.0s ~ 550.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 118.0s (duration 28.0s)
+[GT] 'apnea2' 정렬 완료: 550.0s ~ 579.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 878.0s (duration 29.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [  2/30] 0713_phr_s       beat bal 0.550  chunk bal 0.635  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 300.0s ~ 390.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 613.0s ~ 703.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 110.0s (duration 20.0s)
+[GT] 'apnea2' 정렬 완료: 390.0s ~ 433.0s (duration 43.0s)
+[GT] 'apnea3' 정렬 완료: 703.0s ~ 741.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 831.0s 전체를 test
+  [  3/30] 0715_cis_l       beat bal 0.512  chunk bal 0.463  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_cis_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 301.0s ~ 391.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 604.0s ~ 694.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 391.0s ~ 424.0s (duration 33.0s)
+[GT] 'apnea3' 정렬 완료: 694.0s ~ 725.0s (duration 31.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 785.0s 전체를 test
+  [  4/30] 0715_cis_s       beat bal 0.500  chunk bal 0.500  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 263.0s ~ 353.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 113.0s (duration 23.0s)
+[GT] 'apnea2' 정렬 완료: 353.0s ~ 382.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 710.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 770.0s 전체를 test
+  [  5/30] 0715_ldg_l       beat bal 0.461  chunk bal 0.442  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0715_ldg_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 592.0s ~ 682.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 412.0s (duration 28.0s)
+[GT] 'apnea3' 정렬 완료: 682.0s ~ 717.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 777.0s 전체를 test
+  [  6/30] 0715_ldg_s       beat bal 0.691  chunk bal 0.625  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 294.0s ~ 384.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 615.0s ~ 705.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 114.0s (duration 24.0s)
+[GT] 'apnea2' 정렬 완료: 384.0s ~ 435.0s (duration 51.0s)
+[GT] 'apnea3' 정렬 완료: 705.0s ~ 742.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 802.0s 전체를 test
+  [  7/30] 0716_jyb_l       beat bal 0.371  chunk bal 0.278  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0716_jyb_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 305.0s ~ 395.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 610.0s ~ 700.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 125.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 395.0s ~ 430.0s (duration 35.0s)
+[GT] 'apnea3' 정렬 완료: 700.0s ~ 728.0s (duration 28.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 788.0s 전체를 test
+  [  8/30] 0716_jyb_s       beat bal 0.500  chunk bal 0.500  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 631.0s ~ 721.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 451.0s (duration 50.0s)
+[GT] 'apnea3' 정렬 완료: 721.0s ~ 775.0s (duration 54.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 835.0s 전체를 test
+  [  9/30] 0723_kkw_l       beat bal 0.644  chunk bal 0.679  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0723_kkw_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 309.0s ~ 399.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 625.0s ~ 715.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 129.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 399.0s ~ 445.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 715.0s ~ 766.0s (duration 51.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 826.0s 전체를 test
+  [ 10/30] 0723_kkw_s       beat bal 0.362  chunk bal 0.327  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 311.0s ~ 401.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 131.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 401.0s ~ 448.0s (duration 47.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 780.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 840.0s 전체를 test
+  [ 11/30] 0821_khj_l       beat bal 0.840  chunk bal 0.890  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\0821_khj_s\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 306.0s ~ 396.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 628.0s ~ 718.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 139.0s (duration 49.0s)
+[GT] 'apnea2' 정렬 완료: 396.0s ~ 448.0s (duration 52.0s)
+[GT] 'apnea3' 정렬 완료: 718.0s ~ 757.0s (duration 39.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 817.0s 전체를 test
+  [ 12/30] 0821_khj_s       beat bal 0.685  chunk bal 0.715  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 414.0s ~ 504.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 771.0s ~ 861.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 234.0s (duration 54.0s)
+[GT] 'apnea2' 정렬 완료: 504.0s ~ 591.0s (duration 87.0s)
+[GT] 'apnea3' 정렬 완료: 861.0s ~ 917.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1072.0s 전체를 test
+  [ 13/30] 1030_jdh_l       beat bal 0.831  chunk bal 0.889  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1030_jdh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 381.0s ~ 471.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 698.0s ~ 788.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 471.0s ~ 508.0s (duration 37.0s)
+[GT] 'apnea3' 정렬 완료: 788.0s ~ 825.0s (duration 37.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 945.0s 전체를 test
+  [ 14/30] 1030_jdh_s       beat bal 0.786  chunk bal 0.800  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_l\raw
+[GT] 'base1' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 420.0s ~ 510.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 759.0s ~ 849.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 90.0s ~ 150.0s (duration 60.0s)
+[GT] 'apnea2' 정렬 완료: 510.0s ~ 579.0s (duration 69.0s)
+[GT] 'apnea3' 정렬 완료: 849.0s ~ 936.0s (duration 87.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[CALIB] cali 조각이 없어서 첫 번째 base 구간으로 calibration 합니다.
+[CALIB] first_base:base1: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1036.0s 전체를 test
+  [ 15/30] 1102_jty_l       beat bal 0.492  chunk bal 0.481  (first_base:base1)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1102_jty_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 424.0s ~ 514.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 789.0s ~ 879.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 244.0s (duration 64.0s)
+[GT] 'apnea2' 정렬 완료: 514.0s ~ 609.0s (duration 95.0s)
+[GT] 'apnea3' 정렬 완료: 879.0s ~ 938.0s (duration 59.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 998.0s 전체를 test
+  [ 16/30] 1102_jty_s       beat bal 0.524  chunk bal 0.553  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 710.0s ~ 800.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 530.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 800.0s ~ 865.0s (duration 65.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 925.0s 전체를 test
+  [ 17/30] 1104_khw_l       beat bal 0.900  chunk bal 0.891  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1104_khw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 707.0s ~ 797.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 527.0s (duration 36.0s)
+[GT] 'apnea3' 정렬 완료: 797.0s ~ 839.0s (duration 42.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 899.0s 전체를 test
+  [ 18/30] 1104_khw_s       beat bal 0.949  chunk bal 1.000  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 399.0s ~ 489.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 709.0s ~ 799.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 219.0s (duration 39.0s)
+[GT] 'apnea2' 정렬 완료: 489.0s ~ 529.0s (duration 40.0s)
+[GT] 'apnea3' 정렬 완료: 799.0s ~ 837.0s (duration 38.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 897.0s 전체를 test
+  [ 19/30] 1105_pdm_l       beat bal 0.726  chunk bal 0.800  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1105_pdm_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 395.0s ~ 485.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 695.0s ~ 785.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 215.0s (duration 35.0s)
+[GT] 'apnea2' 정렬 완료: 485.0s ~ 515.0s (duration 30.0s)
+[GT] 'apnea3' 정렬 완료: 785.0s ~ 820.0s (duration 35.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 880.0s 전체를 test
+  [ 20/30] 1105_pdm_s       beat bal 0.795  chunk bal 0.800  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 429.0s ~ 519.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 774.0s ~ 864.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 249.0s (duration 69.0s)
+[GT] 'apnea2' 정렬 완료: 519.0s ~ 594.0s (duration 75.0s)
+[GT] 'apnea3' 정렬 완료: 864.0s ~ 942.0s (duration 78.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 1002.0s 전체를 test
+  [ 21/30] 1108_hmw_l       beat bal 0.947  chunk bal 1.000  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1108_hmw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 425.0s ~ 515.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 760.0s ~ 850.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 245.0s (duration 65.0s)
+[GT] 'apnea2' 정렬 완료: 515.0s ~ 580.0s (duration 65.0s)
+[GT] 'apnea3' 정렬 완료: 850.0s ~ 918.0s (duration 68.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 978.0s 전체를 test
+  [ 22/30] 1108_hmw_s       beat bal 0.647  chunk bal 0.665  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 725.0s ~ 815.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 545.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 815.0s ~ 871.0s (duration 56.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 931.0s 전체를 test
+  [ 23/30] 1111_pje_l       beat bal 0.619  chunk bal 0.662  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1111_pje_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 408.0s ~ 498.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 724.0s ~ 814.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 228.0s (duration 48.0s)
+[GT] 'apnea2' 정렬 완료: 498.0s ~ 544.0s (duration 46.0s)
+[GT] 'apnea3' 정렬 완료: 814.0s ~ 869.0s (duration 55.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 929.0s 전체를 test
+  [ 24/30] 1111_pje_s       beat bal 0.556  chunk bal 0.612  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 387.0s ~ 477.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 699.0s ~ 789.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 207.0s (duration 27.0s)
+[GT] 'apnea2' 정렬 완료: 477.0s ~ 519.0s (duration 42.0s)
+[GT] 'apnea3' 정렬 완료: 789.0s ~ 838.0s (duration 49.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 898.0s 전체를 test
+  [ 25/30] 1113_hjw_l       beat bal 0.801  chunk bal 0.863  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1113_hjw_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 391.0s ~ 481.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 690.0s ~ 780.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 211.0s (duration 31.0s)
+[GT] 'apnea2' 정렬 완료: 481.0s ~ 510.0s (duration 29.0s)
+[GT] 'apnea3' 정렬 완료: 780.0s ~ 800.0s (duration 20.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 938.0s 전체를 test
+  [ 26/30] 1113_hjw_s       beat bal 0.340  chunk bal 0.293  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 428.0s ~ 518.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 746.0s ~ 836.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 518.0s ~ 566.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 836.0s ~ 880.0s (duration 44.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 940.0s 전체를 test
+  [ 27/30] 1119_pjy_l       beat bal 0.783  chunk bal 0.833  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1119_pjy_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 400.0s ~ 490.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 718.0s ~ 808.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 220.0s (duration 40.0s)
+[GT] 'apnea2' 정렬 완료: 490.0s ~ 538.0s (duration 48.0s)
+[GT] 'apnea3' 정렬 완료: 808.0s ~ 855.0s (duration 47.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 915.0s 전체를 test
+  [ 28/30] 1119_pjy_s       beat bal 0.835  chunk bal 0.955  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_l\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 396.0s ~ 486.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 721.0s ~ 811.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 216.0s (duration 36.0s)
+[GT] 'apnea2' 정렬 완료: 486.0s ~ 541.0s (duration 55.0s)
+[GT] 'apnea3' 정렬 완료: 811.0s ~ 854.0s (duration 43.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 914.0s 전체를 test
+  [ 29/30] 1125_kjh_l       beat bal 0.698  chunk bal 0.731  (cali:cali)
+[GT] GT 폴더: C:\Users\user\PycharmProjects\0211_pyppg_숨참기 알고리즘\watch7_pyppgdb_algorithm\1125_kjh_s\raw
+[GT] 'base1' 정렬 완료: 90.0s ~ 180.0s (duration 90.0s)
+[GT] 'base2' 정렬 완료: 401.0s ~ 491.0s (duration 90.0s)
+[GT] 'base3' 정렬 완료: 715.0s ~ 805.0s (duration 90.0s)
+[GT] 'base4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'base5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea1' 정렬 완료: 180.0s ~ 221.0s (duration 41.0s)
+[GT] 'apnea2' 정렬 완료: 491.0s ~ 535.0s (duration 44.0s)
+[GT] 'apnea3' 정렬 완료: 805.0s ~ 867.0s (duration 62.0s)
+[GT] 'apnea4' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'apnea5' -> input_csv 안에서 찾지 못했습니다 (다른 파트일 수 있음). 건너뜁니다.
+[GT] 'cali' 정렬 완료: 0.0s ~ 90.0s (duration 90.0s)
+[CALIB] cali:cali: 0.0s ~ 90.0s (duration 90.0s) -> 이후 960.0s 전체를 test
+  [ 30/30] 1125_kjh_s       beat bal 0.640  chunk bal 0.686  (cali:cali)
+
+[TIME] 1170s
+
+====================================================================================================
+[beat]  (모든 모델이 평가된 session만)
+  group  model          n     Acc BalAcc Recall   Spec   Prec     F1   mBal
+  ALL    step1         30   70.8%  63.9%  48.1%  79.8%  48.3%  48.2%  61.7%
+  ALL    train_all     30   76.8%  66.8%  43.9%  89.7%  62.6%  51.6%  65.5%
+  ALL    oof_hybrid    30   75.8%  67.8%  49.5%  86.1%  58.3%  53.5%  66.1%
+  lay    step1         15   74.2%  66.5%  46.5%  86.5%  60.6%  52.7%  63.5%
+  lay    train_all     15   77.7%  70.8%  53.1%  88.6%  67.5%  59.4%  68.6%
+  lay    oof_hybrid    15   78.9%  72.4%  55.3%  89.4%  69.9%  61.8%  69.7%
+  stand  step1         15   68.0%  62.0%  49.6%  74.5%  40.6%  44.7%  59.9%
+  stand  train_all     15   76.0%  62.7%  34.9%  90.5%  56.4%  43.1%  62.4%
+  stand  oof_hybrid    15   73.1%  63.6%  43.8%  83.5%  48.3%  45.9%  62.4%
+  cali   step1         17   72.7%  67.8%  56.7%  78.9%  51.0%  53.7%  65.8%
+  cali   train_all     17   79.5%  71.0%  51.6%  90.4%  67.5%  58.5%  70.7%
+  cali   oof_hybrid    17   79.2%  73.6%  60.9%  86.3%  63.3%  62.1%  72.8%
+  base1  step1         13   67.2%  56.9%  32.5%  81.3%  41.3%  36.4%  56.4%
+  base1  train_all     13   71.6%  59.2%  30.0%  88.4%  51.1%  37.8%  58.7%
+  base1  oof_hybrid    13   69.3%  57.3%  29.0%  85.6%  44.9%  35.3%  57.2%
+  -- train_all - step1 (ALL, 95% 사람 bootstrap CI)
+     balanced acc           +2.9%p  [-3.2, +9.5]
+     accuracy               +5.9%p  [+0.6, +11.1] *
+     recall                 -4.2%p  [-14.4, +7.0]
+     specificity            +9.9%p  [+5.3, +15.3] *
+     F1                     +3.4%p  [-5.8, +14.1]
+     macro balanced acc     +3.8%p  [-1.1, +9.3]   session 22 개선 / 8 악화, Wilcoxon p=0.031
+  -- oof_hybrid - step1 (ALL, 95% 사람 bootstrap CI)
+     balanced acc           +3.9%p  [-0.9, +10.3]
+     accuracy               +4.9%p  [+0.4, +10.1] *
+     recall                 +1.4%p  [-6.6, +10.9]
+     specificity            +6.3%p  [+1.0, +11.5] *
+     F1                     +5.4%p  [-2.3, +15.4]
+     macro balanced acc     +4.3%p  [-0.3, +9.9]   session 21 개선 / 9 악화, Wilcoxon p=0.067
+
+[chunk]  (모든 모델이 평가된 session만)
+  group  model          n     Acc BalAcc Recall   Spec   Prec     F1   mBal
+  ALL    step1         30   73.0%  65.1%  48.6%  81.5%  48.1%  48.4%  62.9%
+  ALL    train_all     30   78.8%  68.4%  46.7%  90.1%  62.4%  53.4%  67.2%
+  ALL    oof_hybrid    30   78.8%  70.8%  54.1%  87.5%  60.3%  57.1%  68.3%
+  lay    step1         15   75.9%  67.7%  48.3%  87.0%  60.0%  53.5%  64.9%
+  lay    train_all     15   79.1%  72.4%  56.6%  88.2%  65.9%  60.9%  70.1%
+  lay    oof_hybrid    15   81.7%  75.3%  60.5%  90.2%  71.3%  65.4%  72.3%
+  stand  step1         15   69.9%  62.6%  49.0%  76.2%  38.3%  43.0%  61.0%
+  stand  train_all     15   78.4%  62.8%  33.8%  91.9%  55.8%  42.1%  64.2%
+  stand  oof_hybrid    15   75.8%  65.3%  45.9%  84.8%  47.7%  46.8%  64.4%
+  cali   step1         17   74.7%  68.8%  56.8%  80.9%  50.6%  53.5%  66.9%
+  cali   train_all     17   82.0%  72.6%  53.4%  91.8%  69.2%  60.3%  72.7%
+  cali   oof_hybrid    17   82.8%  77.4%  66.1%  88.6%  66.7%  66.4%  76.7%
+  base1  step1         13   69.6%  58.1%  33.3%  82.8%  41.6%  37.0%  57.8%
+  base1  train_all     13   72.6%  60.4%  34.1%  86.6%  48.3%  40.0%  59.9%
+  base1  oof_hybrid    13   70.9%  58.5%  31.7%  85.2%  44.0%  36.9%  57.5%
+  -- train_all - step1 (ALL, 95% 사람 bootstrap CI)
+     balanced acc           +3.3%p  [-2.7, +10.1]
+     accuracy               +5.8%p  [+0.8, +11.5] *
+     recall                 -1.9%p  [-12.8, +11.1]
+     specificity            +8.6%p  [+3.9, +13.6] *
+     F1                     +5.0%p  [-4.3, +18.0]
+     macro balanced acc     +4.2%p  [-1.2, +10.7]   session 19 개선 / 11 악화, Wilcoxon p=0.129
+  -- oof_hybrid - step1 (ALL, 95% 사람 bootstrap CI)
+     balanced acc           +5.7%p  [+0.1, +13.1] *
+     accuracy               +5.8%p  [+0.9, +11.5] *
+     recall                 +5.5%p  [-3.0, +18.1]
+     specificity            +5.9%p  [+1.1, +11.2] *
+     F1                     +8.7%p  [+0.4, +20.9] *
+     macro balanced acc     +5.4%p  [-0.8, +12.9]   session 18 개선 / 12 악화, Wilcoxon p=0.096
+
+[저장] C:\Users\user\PycharmProjects\model_improvement\try_5\oof_runs\compare   (* = CI 가 0을 포함하지 않음)
+====================================================================================================
